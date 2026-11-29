@@ -29,5 +29,15 @@
       {"q": "Do I need an account or to install anything?", "a": "No. The Playground runs in your browser on a computer, tablet or phone, and it is free."},
       {"q": "Can I share a scenario with my team or students?", "a": "Yes. Press \"Copy link to this scenario\" and the link opens the Playground with the same settings, so everyone can run the same project and compare decisions."}
     ]
+  },
+  "pm-templates": {
+    "summary": "PMPORT has 37 free one-page project management templates you can download as PDF and print: 14 for predictive projects (such as the project charter, WBS, risk register and change request), 12 for agile teams (such as the product backlog, sprint planning, burndown chart and retrospective) and 11 for business analysis (such as the business case, BRD, requirements traceability matrix and use case). Three worked examples show a charter, a sprint plan and an RTM filled in for one project.",
+    "faq": [
+      {"q": "Are the PMPORT project management templates free?", "a": "Yes. All 37 templates and the three worked examples are free PDF downloads. You do not need an account, and you can use and adapt them for your own projects."},
+      {"q": "Which templates does a predictive (waterfall) project need?", "a": "Most predictive projects use a project charter, stakeholder register, WBS and WBS dictionary, schedule, RACI matrix, communications plan, risk register, issue log, change requests, status reports, a lessons learned register and a closure report. Tailor the set to the size and risk of the project."},
+      {"q": "Which artifacts do agile and Scrum teams use?", "a": "Scrum's three artifacts are the product backlog, the sprint backlog and the increment, with the product goal, sprint goal and Definition of Done as their commitments. Teams also commonly use a product vision board, user story cards, a burndown chart, sprint review and retrospective notes, a release plan and a team working agreement."},
+      {"q": "What is a requirements traceability matrix?", "a": "A requirements traceability matrix (RTM) is a table that links each requirement back to its business objective and forward to its design, build and test. It shows that every requirement is delivered and tested, and that nothing was built without a reason."},
+      {"q": "Can I edit the templates?", "a": "You can print them and fill them in by hand, or type into them in a PDF editor. If you prefer to fill in templates online, PMPORT's Artifacts Lab has 22 interactive templates you can edit and export."}
+    ]
   }
 }

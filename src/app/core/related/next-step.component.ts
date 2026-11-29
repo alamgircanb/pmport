@@ -27,6 +27,7 @@ const NEXT:Record<string,Step[]>={
   'pm-calculators':[PLAYGROUND,PMP,{label:'Look up a term',text:'Plain-English definitions with examples.',path:'/pm-glossary'}],
   'pm-calculators/':[{label:'See it in a simulation',text:'Watch earned value, risk reserve and schedule change week by week.',path:'/pm-playground'},PMP,{label:'All calculators',text:'Seven free calculators, each with a worked example.',path:'/pm-calculators'}],
   'pm-calculators/risk-emv-calculator':[RISK_SIM,{label:'See risk reserve in action',text:'The risk and reserve simulator drains contingency as risks hit.',path:'/pm-playground'},{label:'All calculators',text:'Seven free calculators, each with a worked example.',path:'/pm-calculators'}],
+  'pm-templates':[{label:'Fill in templates online',text:'22 interactive templates you can edit and export.',path:'/pm-tools'},CALCULATORS,PMP],
   'pm-datalab':[{label:'Start with SQL',text:'Real queries on a project portfolio, checked at once.',path:'/pm-datalab/sql'},PLAYGROUND,PMP],
   'pm-datalab/':[{label:'Try another DataLab module',text:'SQL, Excel, Power BI DAX, Python and status reporting on the same data.',path:'/pm-datalab'},{label:'Tell the story with charts',text:'Chart Lab shows which chart makes the data clear.',path:'/pm-playground/chart-lab'},PLAYGROUND],
   'pm-glossary/':[DAILY,PMP,PLAYGROUND],

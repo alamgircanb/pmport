@@ -36,6 +36,7 @@ export const NAV_GROUPS:NavGroup[]=[
     {label:'PM templates',path:'/pm-tools',exact:true},
     {label:'BA templates',path:'/pm-tools/ba'},
     {label:'Team & developer templates',path:'/pm-tools/teams'},
+    {label:'Printable templates (PDF)',path:'/pm-templates'},
     {label:'Calculators',path:'/pm-calculators'},
     {label:'PERT / CPM critical path',path:'/pm-tools/pert-cpm'},
     {label:'Diagram Studio',path:'/pm-tools/diagram-studio'},

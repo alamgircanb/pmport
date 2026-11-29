@@ -25,6 +25,7 @@ export const routes:Routes=[
   {path:'pm-calculators/monte-carlo-schedule-simulator',loadComponent:()=>import('./pages/calculators/monte-carlo.component').then(m=>m.MonteCarloComponent)},
   {path:'pm-calculators/sprint-capacity-velocity-calculator',loadComponent:()=>import('./pages/calculators/sprint-capacity.component').then(m=>m.SprintCapacityComponent)},
   {path:'pm-calculators/communication-channels-calculator',loadComponent:()=>import('./pages/calculators/channels-calculator.component').then(m=>m.ChannelsCalculatorComponent)},
+  {path:'pm-templates',loadComponent:()=>import('./pages/templates/templates-library.component').then(m=>m.TemplatesLibraryComponent)},
   {path:'pm-glossary',loadComponent:()=>import('./pages/glossary/glossary-hub.component').then(m=>m.GlossaryHubComponent)},
   {path:'pm-glossary/:slug',data:{seoCustom:true},loadComponent:()=>import('./pages/glossary/glossary-term.component').then(m=>m.GlossaryTermComponent)},
   {path:'pm-tools/diagram-studio',canDeactivate:[unsaved],loadComponent:()=>import('./pages/diagram/diagram.component').then(m=>m.DiagramComponent)},

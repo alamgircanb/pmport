@@ -147,6 +147,12 @@ customHtml['pm-glossary']=`<p class="seo-eyebrow">Glossary</p><h1>Project manage
   Object.entries(byLetter).map(([l,ts])=>`<h2>${l}</h2><ul>${ts.map(t=>`<li><a href="/pm-glossary/${t.slug}">${escText(t.term)}</a>: ${escText(t.definition.split(/(?<=\.)\s/)[0])}</li>`).join('')}</ul>`).join('');
 customHtml['pm-calculators']=`<p class="seo-eyebrow">Calculators</p><h1>Free project management calculators</h1><p>${escText(pages['pm-calculators'].description)}</p><ul>`+
   Object.entries(pages).filter(([p])=>p.startsWith('pm-calculators/')).map(([p,pg])=>`<li><a href="/${p}">${escText(pg.title.replace(/ \| PMPORT$/,''))}</a>: ${escText(pg.description)}</li>`).join('')+'</ul>';
+// Printable template library: list every template with its PDF (src/app/pages/templates/template-library.json).
+const templateLib=JSON.parse(readFileSync(join(root,'src/app/pages/templates/template-library.json'),'utf8'));
+customHtml['pm-templates']=`<p class="seo-eyebrow">Printable templates</p><h1>Free project management templates</h1><p>${escText(pages['pm-templates'].description)}</p>`+
+  [['predictive','Predictive project templates'],['agile','Agile and Scrum templates'],['ba','Business analysis templates']].map(([k,h])=>`<h2>${h}</h2><ul>`+
+  templateLib.filter(t=>t.track===k).map(t=>`<li><a href="/templates/pdf/${t.id}.pdf">${escText(t.name)}${t.example?' (worked example)':''}</a>: ${escText(t.purpose)}</li>`).join('')+'</ul>').join('')+
+  `<p><a href="/templates/pmport-project-artifact-templates.pdf">Download all templates in one PDF</a>. To fill in templates online, use <a href="/pm-tools">Artifacts Lab</a>.</p>`;
 // DataLab: list every exercise (title and task, never the solution) on each lab's page, so search engines
 // and AI assistants can see what the labs actually teach. Read from the lab data files, so the lists stay in sync.
 function labItems(file,fields,optional=[]){
@@ -270,6 +276,7 @@ const sections=[
   ['pm-learninglink','LearningLink','200 popular free YouTube channels and websites for project management, business analysis, data analytics and coding.'],
   ['pm-datalab','DataLab','Free graded practice in SQL, Excel, Power BI DAX, Python and status reporting, all on one sample project dataset.'],
   ['pm-playground','Playground','Five interactive simulators: project delivery, Kanban flow, risk and reserve, change adoption and technical debt, each with challenges and a debrief.'],
+  ['pm-templates','Printable templates','37 free one-page PDF templates for predictive projects, agile teams and business analysis, with worked examples.'],
   ['pm-calculators','Calculators','Free earned value, PERT, risk EMV, NPV/ROI, Monte Carlo and sprint capacity calculators, each with formulas and a worked example.'],
   ['pm-glossary','Glossary','More than 200 project management, agile and business analysis terms explained in plain English with examples.'],
   ['media','PMPortLive Videos','Short videos that explain one project management or business analysis concept at a time.'],
@@ -365,7 +372,7 @@ const llmGroups=[
   ['DataLab: SQL, Excel, Power BI and Python practice',p=>p.startsWith('pm-datalab')],
   ['Calculators',p=>p.startsWith('pm-calculators')],
   ['Articles and study guides',p=>p.startsWith('resources')],
-  ['Templates and tools',p=>p.startsWith('pm-tools')],
+  ['Templates and tools',p=>p.startsWith('pm-tools')||p==='pm-templates'],
   ['Interactive simulators',p=>p.startsWith('pm-playground')],
   ['Learning journeys',p=>p.startsWith('journeys')],
   ['Glossary',p=>p==='pm-glossary'],
