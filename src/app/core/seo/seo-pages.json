@@ -79,6 +79,30 @@
   "title": "NotePad: Free Online Notepad to Write, Draw & Export | PMPORT",
   "description": "Free online notepad: write, draw or type notes on several pages, then export them as PDF, Word, JPG or GIF. Nothing to install, no sign-up."
  },
+ "career": {
+  "label": "Career",
+  "title": "PM & BA Careers in Canada: Jobs, Salaries, Career Paths | PMPORT",
+  "description": "Free career hub for project managers and business analysts in Canada: current jobs with direct employer links, salaries by province, career paths and interview prep.",
+  "published": "2026-11-29"
+ },
+ "career/pm-ba-jobs": {
+  "label": "PM & BA jobs",
+  "title": "Project Manager & Business Analyst Jobs in Canada | PMPORT",
+  "description": "Hand-picked project manager, program manager, PMO and business analyst jobs in Canada. Every Apply link goes straight to the employer's own careers site.",
+  "published": "2026-11-29"
+ },
+ "career/salary-guide": {
+  "label": "Salary guide",
+  "title": "Project Manager & Business Analyst Salary in Canada (by Province) | PMPORT",
+  "description": "Low, median and high wages for IT and construction project managers, business analysts and scrum masters in every province, from Government of Canada Job Bank data.",
+  "published": "2026-11-29"
+ },
+ "career/paths": {
+  "label": "Career paths",
+  "title": "Project Management & Business Analysis Career Paths | PMPORT",
+  "description": "Step-by-step career paths from project coordinator to PMO lead, junior BA to product owner, and scrum master to agile coach, with the certification for each step.",
+  "published": "2026-11-29"
+ },
  "pm-jobs-prep": {
   "title": "Project Manager & Business Analyst Interview Prep | PMPORT",
   "description": "Prepare for project manager, PMO analyst and business analyst job interviews with practical guidance and practice questions.",

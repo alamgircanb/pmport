@@ -43,7 +43,11 @@ export const NAV_GROUPS:NavGroup[]=[
     {label:'Diagram Studio',path:'/pm-tools/diagram-studio'},
     {label:'Notes',path:'/pm-handaid'}]},
   {id:'career',label:'Career',links:[
-    {label:'Job prep',path:'/pm-jobs-prep'},
+    {label:'Career hub',path:'/career',exact:true},
+    {label:'PM & BA jobs',path:'/career/pm-ba-jobs'},
+    {label:'Salary guide',path:'/career/salary-guide'},
+    {label:'Career paths',path:'/career/paths'},
+    {label:'Interview prep',path:'/pm-jobs-prep'},
     {label:'Events & gallery',path:'/events'}]},
 ];
 

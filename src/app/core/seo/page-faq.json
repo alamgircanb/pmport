@@ -64,5 +64,41 @@
       {"q": "What is a requirements traceability matrix?", "a": "A requirements traceability matrix (RTM) is a table that links each requirement back to its business objective and forward to its design, build and test. It shows that every requirement is delivered and tested, and that nothing was built without a reason."},
       {"q": "Can I edit the templates?", "a": "You can print them and fill them in by hand, or type into them in a PDF editor. If you prefer to fill in templates online, PMPORT's Artifacts Lab has 22 interactive templates you can edit and export."}
     ]
+  },
+  "career": {
+    "summary": "PMPORT's Career section helps project managers and business analysts in Canada find work and plan their next step. It has a hand-picked job board where every Apply link goes to the employer's own careers site, a salary guide with Job Bank wages for seven PM, BA and agile roles in every province, career paths from entry level to lead, and 51 interview questions with STAR answers.",
+    "faq": [
+      {"q": "Is the PMPORT Career section free?", "a": "Yes. The job board, salary guide, career paths and interview prep are free and need no account."},
+      {"q": "Does PMPORT post jobs from LinkedIn or Indeed?", "a": "No. Jobs are hand-picked, and the Apply button opens the employer's own careers page (for example on Workday, Greenhouse or Lever), so you apply directly with the company."},
+      {"q": "Where do the salary numbers come from?", "a": "From the Government of Canada Job Bank, which publishes low, median and high hourly wages for each occupation by province. PMPORT shows them for project manager, business analyst and scrum master roles and converts the median to a yearly figure."}
+    ]
+  },
+  "career/pm-ba-jobs": {
+    "summary": "This board lists hand-picked project manager, program manager, PMO and business analyst jobs in Canada. Each job shows the location, remote or hybrid status and the pay range when the employer posts one. The Apply button always opens the employer's own careers site, and jobs drop off when they have not been re-checked as open for 30 days.",
+    "faq": [
+      {"q": "How do I apply for a job on this board?", "a": "Press Apply. It opens the job on the employer's own careers site, where you apply directly. PMPORT does not collect applications or resumes."},
+      {"q": "How current are the jobs?", "a": "Each job shows the date it was last checked as open. Jobs that have not been re-checked within 30 days are removed from the list automatically."},
+      {"q": "Why are some pay ranges in US dollars?", "a": "Pay is copied exactly as the employer posted it. Some companies that hire remotely across Canada and the US post one range in US dollars."},
+      {"q": "How should I prepare before I apply?", "a": "Tailor your resume to the posting's keywords, prepare STAR stories with numbers, and practise with PMPORT's 51 interview questions. If the role asks for PMP or CBAP, the free exam simulators can help you get there."}
+    ]
+  },
+  "career/salary-guide": {
+    "summary": "In Canada the median wage for an IT project manager (computer projects manager, NOC 20012) is $66.67 an hour, about $130,000 a year. Construction project managers earn a median of $48.72 an hour (about $95,000), scrum masters $50.00 (about $98,000), IT business analysts $45.13 (about $88,000) and non-technical project managers $29.00 (about $57,000), according to Government of Canada Job Bank data.",
+    "faq": [
+      {"q": "How much does a project manager make in Canada?", "a": "It depends on the field. Job Bank's median for an IT (computer projects) manager is $66.67 an hour, about $130,000 a year, and for a construction project manager it is $48.72 an hour, about $95,000. Non-technical project manager roles, which are often closer to coordination, have a median of $29.00 an hour."},
+      {"q": "How much does a business analyst make in Canada?", "a": "Job Bank's median for an IT business analyst (business analyst, informatics) is $45.13 an hour, about $88,000 a year. For a business management analyst it is $44.10 an hour, and for a business analyst project manager it is $46.70 an hour."},
+      {"q": "How is the yearly salary calculated?", "a": "Job Bank publishes hourly wages. PMPORT multiplies the hourly wage by 1,950 hours (37.5 hours a week for 52 weeks) and rounds to the nearest thousand."},
+      {"q": "What do low, median and high mean?", "a": "The median is the middle wage: half of workers earn more and half earn less. Low and high show the lower and upper end of the range reported for that occupation and area."},
+      {"q": "Why is there no figure for some provinces?", "a": "Job Bank does not publish a wage when there are too few survey responses for that occupation in that area. Use the Canada figure or a nearby province as a guide."}
+    ]
+  },
+  "career/paths": {
+    "summary": "There are three common paths. In project management you move from project coordinator to project manager, senior project or program manager and PMO lead. In business analysis you move from junior BA to business analyst, senior BA and product owner or transformation lead. In agile delivery you move from team member to scrum master and agile coach. CAPM and ECBA suit the first step; PMP and CBAP suit experienced practitioners.",
+    "faq": [
+      {"q": "How do I become a project manager with no experience?", "a": "Start in a project coordinator or PMO support role, learn the core documents (charter, schedule, RAID log, status report) and consider the CAPM, which needs 23 hours of project management education and no project experience."},
+      {"q": "When should I get the PMP?", "a": "When you have the experience PMI asks for: typically 36 months leading projects with a four-year degree, or 60 months with a secondary diploma, plus 35 hours of project management education."},
+      {"q": "How do I move from business analyst to senior BA?", "a": "Lead the analysis on larger initiatives, own the business case and solution evaluation, and coach others. The CBAP fits this stage; IIBA asks for 7,500 hours of business analysis work experience in the last 10 years."},
+      {"q": "Can a business analyst become a project manager?", "a": "Yes. BAs already work with stakeholders, scope and requirements. Add planning, budgeting and risk skills, take on coordination work, and consider the CAPM or PMP depending on your experience."}
+    ]
   }
 }

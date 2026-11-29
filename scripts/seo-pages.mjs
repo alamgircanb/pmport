@@ -242,6 +242,29 @@ for(const c of certs){
 
 // Answer-first summaries and FAQs (src/app/core/seo/page-faq.json, the same file the pages show), so search engines
 // and AI assistants read a direct answer near the top and a FAQ with matching FAQPage structured data.
+// Career section: job board, salary guide and career paths (data in src/app/pages/career).
+const careerDir='src/app/pages/career';
+const jobs=JSON.parse(readFileSync(join(root,careerDir,'jobs.json'),'utf8'))
+  .filter(j=>Date.now()-new Date(j.checked+'T12:00:00Z').getTime()<=30*864e5).sort((a,b)=>b.posted.localeCompare(a.posted));
+const salary=JSON.parse(readFileSync(join(root,careerDir,'salaries.json'),'utf8'));
+const careerPaths=JSON.parse(readFileSync(join(root,careerDir,'career-paths.json'),'utf8'));
+const perYear=h=>'$'+(Math.round(h*1950/1000)*1000).toLocaleString('en-CA');
+const careerLinks=`<p><a href="/career">Career hub</a> · <a href="/career/pm-ba-jobs">PM &amp; BA jobs</a> · <a href="/career/salary-guide">Salary guide</a> · <a href="/career/paths">Career paths</a> · <a href="/pm-jobs-prep">Interview prep</a></p>`;
+const careerHead=(path,eyebrow,h1)=>`<p class="seo-eyebrow">${escText(eyebrow)}</p><h1>${escText(h1)}</h1><p>${escText(pages[path].description)}</p>`;
+const jobList=list=>`<ul>${list.map(j=>`<li><a href="${escText(j.apply).replace(/"/g,"&quot;")}" rel="noopener">${escText(j.title)}</a>, ${escText(j.company)}: ${escText(j.location)}, ${escText(j.mode)}${j.pay?`, ${escText(j.pay)}`:''}. Posted ${j.posted}.</li>`).join('')}</ul>`;
+customHtml['career/pm-ba-jobs']=careerHead('career/pm-ba-jobs','Career · Jobs','Project manager and business analyst jobs in Canada')+
+  (jobs.length?`<h2>Open jobs</h2>${jobList(jobs)}`:'<p>New jobs are being checked.</p>')+
+  `<p>Every Apply link opens the employer's own careers site. Jobs drop off when they have not been re-checked as open for 30 days.</p>`+careerLinks;
+customHtml['career/salary-guide']=careerHead('career/salary-guide','Career · Salary guide','Project manager and business analyst salaries in Canada')+
+  `<h2>Median wages in Canada</h2><table><thead><tr><th>Role</th><th>Low</th><th>Median</th><th>High</th><th>Median per year</th></tr></thead><tbody>`+
+  salary.roles.map(r=>{const w=r.wages.Canada;return `<tr><td>${escText(r.label)} (NOC ${r.noc})</td><td>$${w[0].toFixed(2)}</td><td>$${w[1].toFixed(2)}</td><td>$${w[2].toFixed(2)}</td><td>${perYear(w[1])}</td></tr>`;}).join('')+
+  `</tbody></table><p>Hourly wages in Canadian dollars from Government of Canada Job Bank, retrieved ${salary.retrieved}. Yearly figures use 1,950 hours (37.5 hours a week). The page shows every province and territory.</p>`+careerLinks;
+customHtml['career/paths']=careerHead('career/paths','Career · Career paths','Project management and business analysis career paths')+
+  careerPaths.map(p=>`<h2>${escText(p.label)}</h2><p>${escText(p.intro)}</p><ol>${p.steps.map(st=>`<li><strong>${escText(st.role)}</strong> (${escText(st.stage)}, ${escText(st.years)}): ${escText(st.does)} Certification: <a href="${st.cert.path}">${escText(st.cert.code)}</a>.</li>`).join('')}</ol>`).join('')+careerLinks;
+customHtml['career']=careerHead('career','Career','Grow your project management and business analysis career')+
+  `<ul><li><a href="/career/pm-ba-jobs">PM &amp; BA jobs</a>: ${jobs.length} hand-picked openings in Canada with direct employer links.</li><li><a href="/career/salary-guide">Salary guide</a>: Job Bank wages for 7 roles in every province.</li><li><a href="/career/paths">Career paths</a>: project management, business analysis and agile roadmaps.</li><li><a href="/pm-jobs-prep">Interview prep</a>: 51 behavioural questions with STAR answers.</li></ul>`+
+  (jobs.length?`<h2>Latest jobs</h2>${jobList(jobs.slice(0,4))}`:'');
+
 const pageFaq=JSON.parse(readFileSync(join(root,'src/app/core/seo/page-faq.json'),'utf8'));
 for(const [path,d] of Object.entries(pageFaq)){
   if(!customHtml[path])throw new Error(`page-faq.json: no crawler text for ${path}`);
@@ -280,6 +303,7 @@ const sections=[
   ['pm-calculators','Calculators','Free earned value, PERT, risk EMV, NPV/ROI, Monte Carlo and sprint capacity calculators, each with formulas and a worked example.'],
   ['pm-glossary','Glossary','More than 200 project management, agile and business analysis terms explained in plain English with examples.'],
   ['media','PMPortLive Videos','Short videos that explain one project management or business analysis concept at a time.'],
+  ['career','Career','Project manager and business analyst jobs in Canada with direct employer links, salaries by province and career paths.'],
   ['pm-jobs-prep','JOBS Prep','Practical guidance and practice questions for project manager, PMO analyst and business analyst job interviews.'],
   ['pm-handaid','NotePad','A free online notepad: write, draw or type notes on several pages, then export them as PDF, Word, JPG or GIF.'],
   ['events','Events & Gallery','Community events, PMI South Saskatchewan activities and posts from LinkedIn and Facebook.'],
@@ -376,7 +400,8 @@ const llmGroups=[
   ['Interactive simulators',p=>p.startsWith('pm-playground')],
   ['Learning journeys',p=>p.startsWith('journeys')],
   ['Glossary',p=>p==='pm-glossary'],
-  ['More',p=>['pm-learninglink','media','pm-jobs-prep','pm-handaid','about','about-pmport'].includes(p)]
+  ['Career: jobs, salaries and career paths',p=>p.startsWith('career')||p==='pm-jobs-prep'],
+  ['More',p=>['pm-learninglink','media','pm-handaid','about','about-pmport'].includes(p)]
 ];
 const llmLine=([p,pg])=>`- [${pg.title.replace(/ \| PMPORT$/,'').replace(/^PMPORT \| /,'')}](${SITE}/${p}): ${pg.description}`;
 const indexable=Object.entries(pages).filter(([p,pg])=>p&&!pg.noindex);

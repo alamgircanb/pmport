@@ -1,0 +1,546 @@
+{
+ "retrieved": "2026-11-29",
+ "provinces": [
+  "Canada",
+  "Alberta",
+  "British Columbia",
+  "Manitoba",
+  "New Brunswick",
+  "Newfoundland and Labrador",
+  "Northwest Territories",
+  "Nova Scotia",
+  "Nunavut",
+  "Ontario",
+  "Prince Edward Island",
+  "Quebec",
+  "Saskatchewan",
+  "Yukon"
+ ],
+ "roles": [
+  {
+   "id": "it-pm",
+   "label": "IT project manager",
+   "jobBankTitle": "Computer projects manager",
+   "noc": "20012",
+   "source": "https://www.jobbank.gc.ca/marketreport/wages-occupation/1452/ca",
+   "period": "2023-2024",
+   "wages": {
+    "Canada": [
+     43.75,
+     66.67,
+     103.37
+    ],
+    "Alberta": [
+     44.23,
+     67.31,
+     96.15
+    ],
+    "British Columbia": [
+     40.87,
+     63.16,
+     100.96
+    ],
+    "Manitoba": [
+     41.83,
+     58.65,
+     87.82
+    ],
+    "New Brunswick": [
+     33.33,
+     56.61,
+     94.02
+    ],
+    "Newfoundland and Labrador": [
+     41.83,
+     54.5,
+     88.94
+    ],
+    "Nova Scotia": [
+     46.15,
+     58.97,
+     96.15
+    ],
+    "Nunavut": [
+     54.64,
+     75.43,
+     104.47
+    ],
+    "Ontario": [
+     45.07,
+     66.67,
+     107.69
+    ],
+    "Prince Edward Island": [
+     19.94,
+     58.97,
+     87.18
+    ],
+    "Quebec": [
+     45.67,
+     67.55,
+     103.84
+    ],
+    "Saskatchewan": [
+     40.0,
+     61.54,
+     79.33
+    ],
+    "Yukon": [
+     45.6,
+     65.68,
+     91.93
+    ]
+   }
+  },
+  {
+   "id": "construction-pm",
+   "label": "Construction project manager",
+   "jobBankTitle": "Project manager, construction",
+   "noc": "70010",
+   "source": "https://www.jobbank.gc.ca/marketreport/wages-occupation/24311/ca",
+   "period": "2023-2024",
+   "wages": {
+    "Canada": [
+     31.25,
+     48.72,
+     83.76
+    ],
+    "Alberta": [
+     34.62,
+     50.0,
+     96.15
+    ],
+    "British Columbia": [
+     31.0,
+     51.28,
+     75.0
+    ],
+    "Manitoba": [
+     30.0,
+     44.23,
+     64.9
+    ],
+    "New Brunswick": [
+     20.0,
+     42.31,
+     60.58
+    ],
+    "Newfoundland and Labrador": [
+     25.0,
+     46.15,
+     81.73
+    ],
+    "Northwest Territories": [
+     44.37,
+     63.46,
+     80.74
+    ],
+    "Nova Scotia": [
+     30.0,
+     41.35,
+     62.98
+    ],
+    "Nunavut": [
+     40.36,
+     64.17,
+     85.61
+    ],
+    "Ontario": [
+     30.77,
+     50.61,
+     91.91
+    ],
+    "Prince Edward Island": [
+     31.14,
+     45.33,
+     73.53
+    ],
+    "Quebec": [
+     30.0,
+     44.0,
+     72.12
+    ],
+    "Saskatchewan": [
+     33.65,
+     49.68,
+     76.92
+    ],
+    "Yukon": [
+     48.0,
+     54.49,
+     80.0
+    ]
+   }
+  },
+  {
+   "id": "scrum-master",
+   "label": "Scrum master",
+   "jobBankTitle": "Scrum master",
+   "noc": "10019",
+   "source": "https://www.jobbank.gc.ca/marketreport/wages-occupation/296938/ca",
+   "period": "2023-2024",
+   "wages": {
+    "Canada": [
+     29.88,
+     50.0,
+     85.16
+    ],
+    "Alberta": [
+     40.0,
+     53.85,
+     104.4
+    ],
+    "British Columbia": [
+     34.92,
+     50.81,
+     80.43
+    ],
+    "Manitoba": [
+     23.08,
+     49.5,
+     61.3
+    ],
+    "New Brunswick": [
+     32.64,
+     48.2,
+     76.26
+    ],
+    "Newfoundland and Labrador": [
+     34.0,
+     45.6,
+     65.0
+    ],
+    "Northwest Territories": [
+     44.68,
+     61.57,
+     87.91
+    ],
+    "Nova Scotia": [
+     33.57,
+     51.06,
+     81.73
+    ],
+    "Nunavut": [
+     49.88,
+     69.29,
+     99.26
+    ],
+    "Ontario": [
+     38.46,
+     50.48,
+     77.0
+    ],
+    "Prince Edward Island": [
+     36.68,
+     51.69,
+     67.87
+    ],
+    "Quebec": [
+     23.08,
+     49.45,
+     92.31
+    ],
+    "Saskatchewan": [
+     32.7,
+     49.64,
+     82.54
+    ],
+    "Yukon": [
+     45.23,
+     59.66,
+     80.43
+    ]
+   }
+  },
+  {
+   "id": "ba-pm",
+   "label": "Business analyst / project manager",
+   "jobBankTitle": "Business analyst project manager",
+   "noc": "11201",
+   "source": "https://www.jobbank.gc.ca/marketreport/wages-occupation/296424/ca",
+   "period": "2024-2025",
+   "wages": {
+    "Canada": [
+     29.35,
+     46.7,
+     72.12
+    ],
+    "Alberta": [
+     29.58,
+     48.78,
+     71.91
+    ],
+    "British Columbia": [
+     29.81,
+     48.0,
+     75.9
+    ],
+    "Manitoba": [
+     22.75,
+     38.37,
+     60.1
+    ],
+    "New Brunswick": [
+     24.98,
+     40.88,
+     63.1
+    ],
+    "Newfoundland and Labrador": [
+     16.35,
+     40.0,
+     71.43
+    ],
+    "Nova Scotia": [
+     26.92,
+     42.5,
+     76.92
+    ],
+    "Ontario": [
+     28.85,
+     47.95,
+     78.53
+    ],
+    "Prince Edward Island": [
+     25.0,
+     37.5,
+     49.74
+    ],
+    "Quebec": [
+     30.12,
+     45.6,
+     64.51
+    ],
+    "Saskatchewan": [
+     25.53,
+     44.1,
+     76.0
+    ],
+    "Yukon": [
+     36.94,
+     47.9,
+     62.95
+    ]
+   }
+  },
+  {
+   "id": "it-ba",
+   "label": "IT business analyst",
+   "jobBankTitle": "Business analyst, informatics",
+   "noc": "21221",
+   "source": "https://www.jobbank.gc.ca/marketreport/wages-occupation/22505/ca",
+   "period": "2023-2024",
+   "wages": {
+    "Canada": [
+     30.67,
+     45.13,
+     62.5
+    ],
+    "Alberta": [
+     33.33,
+     48.08,
+     72.12
+    ],
+    "British Columbia": [
+     27.4,
+     42.4,
+     60.44
+    ],
+    "Manitoba": [
+     27.98,
+     43.5,
+     57.69
+    ],
+    "New Brunswick": [
+     25.38,
+     38.5,
+     53.33
+    ],
+    "Newfoundland and Labrador": [
+     33.96,
+     46.33,
+     60.66
+    ],
+    "Nova Scotia": [
+     27.0,
+     46.15,
+     66.67
+    ],
+    "Ontario": [
+     33.33,
+     45.13,
+     62.5
+    ],
+    "Prince Edward Island": [
+     28.84,
+     38.34,
+     52.85
+    ],
+    "Quebec": [
+     30.05,
+     46.15,
+     67.39
+    ],
+    "Saskatchewan": [
+     29.02,
+     47.85,
+     56.0
+    ]
+   }
+  },
+  {
+   "id": "business-analyst",
+   "label": "Business analyst (management)",
+   "jobBankTitle": "Analyst, business management",
+   "noc": "11201",
+   "source": "https://www.jobbank.gc.ca/marketreport/wages-occupation/287/ca",
+   "period": "2023-2024",
+   "wages": {
+    "Canada": [
+     27.0,
+     44.1,
+     69.71
+    ],
+    "Alberta": [
+     30.0,
+     44.55,
+     73.81
+    ],
+    "British Columbia": [
+     29.25,
+     47.0,
+     73.85
+    ],
+    "Manitoba": [
+     24.23,
+     36.92,
+     54.52
+    ],
+    "New Brunswick": [
+     21.63,
+     39.88,
+     62.5
+    ],
+    "Newfoundland and Labrador": [
+     16.5,
+     33.33,
+     50.22
+    ],
+    "Northwest Territories": [
+     39.29,
+     57.25,
+     75.09
+    ],
+    "Nova Scotia": [
+     26.92,
+     40.0,
+     76.92
+    ],
+    "Ontario": [
+     27.97,
+     44.94,
+     74.36
+    ],
+    "Prince Edward Island": [
+     23.08,
+     42.05,
+     54.87
+    ],
+    "Quebec": [
+     26.67,
+     44.51,
+     60.73
+    ],
+    "Saskatchewan": [
+     32.68,
+     44.1,
+     63.11
+    ],
+    "Yukon": [
+     33.38,
+     45.27,
+     59.05
+    ]
+   }
+  },
+  {
+   "id": "pm-non-technical",
+   "label": "Project manager (non-technical) / coordinator",
+   "jobBankTitle": "Project manager, non-technical",
+   "noc": "13100",
+   "source": "https://www.jobbank.gc.ca/marketreport/wages-occupation/25781/ca",
+   "period": "2023-2024",
+   "wages": {
+    "Canada": [
+     21.0,
+     29.0,
+     44.15
+    ],
+    "Alberta": [
+     21.0,
+     30.77,
+     48.08
+    ],
+    "British Columbia": [
+     22.12,
+     29.57,
+     46.7
+    ],
+    "Manitoba": [
+     18.0,
+     26.15,
+     42.44
+    ],
+    "New Brunswick": [
+     19.23,
+     26.3,
+     45.13
+    ],
+    "Newfoundland and Labrador": [
+     20.0,
+     28.57,
+     43.96
+    ],
+    "Northwest Territories": [
+     30.0,
+     38.5,
+     61.0
+    ],
+    "Nova Scotia": [
+     19.71,
+     26.67,
+     40.51
+    ],
+    "Nunavut": [
+     23.0,
+     37.0,
+     56.41
+    ],
+    "Ontario": [
+     19.97,
+     29.38,
+     45.0
+    ],
+    "Prince Edward Island": [
+     19.23,
+     27.88,
+     39.96
+    ],
+    "Quebec": [
+     22.08,
+     28.9,
+     41.54
+    ],
+    "Saskatchewan": [
+     20.0,
+     28.05,
+     45.0
+    ],
+    "Yukon": [
+     32.14,
+     38.0,
+     49.06
+    ]
+   }
+  }
+ ]
+}
