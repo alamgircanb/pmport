@@ -79,6 +79,12 @@
   "title": "NotePad: Free Online Notepad to Write, Draw & Export | PMPORT",
   "description": "Free online notepad: write, draw or type notes on several pages, then export them as PDF, Word, JPG or GIF. Nothing to install, no sign-up."
  },
+ "jobs": {
+  "label": "Job board",
+  "title": "Project Manager, Business Analyst, Data & IT Jobs in Saskatchewan | PMPORT",
+  "description": "Open project management, business analysis, data analytics and IT jobs in Regina, Saskatchewan and remote in Canada, with full job details and a direct apply link.",
+  "image": "og/jobs.jpg"
+ },
  "pm-jobs-prep": {
   "title": "Project Manager & Business Analyst Interview Prep | PMPORT",
   "description": "Prepare for project manager, PMO analyst and business analyst job interviews with practical guidance and practice questions.",

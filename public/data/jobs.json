@@ -1,0 +1,272 @@
+{
+  "_howToEdit": "Add one object per job to 'jobs'. 'posted' and 'closes' are YYYY-MM-DD. A job is hidden automatically after 'closes' (or 45 days after 'posted' if there is no closing date). Set 'published' to false to hide a job without deleting it. 'applyUrl' is where the Apply button goes. Write the description in your own words and always link to the original posting.",
+  "jobs": [
+    {
+      "slug": "business-analyst-cots-finney-taylor-regina",
+      "title": "Business Analyst – COTS (Financial Services)",
+      "company": "Finney-Taylor Consulting Group (for a client)",
+      "location": "Regina, SK",
+      "workMode": "Onsite",
+      "type": "Contract (to October 2028)",
+      "category": "Business analysis",
+      "salary": "Negotiable",
+      "posted": "2026-11-23",
+      "closes": "2026-12-01",
+      "source": "Indeed",
+      "applyUrl": "https://to.indeed.com/aav7gwtkwc4d",
+      "summary": "A financial-services client needs an experienced business analyst to support a configurable, off-the-shelf (COTS) lending platform: turning business needs into system rules and testable requirements, and helping releases move safely from development to production.",
+      "responsibilities": [
+        "Translate business requirements into technical specifications, business rules, configurations and testable requirements",
+        "Coordinate software releases across development, test and production environments",
+        "Write and run test plans, test cases, regression tests and user acceptance testing",
+        "Work inside an Agile team using Jira and Azure DevOps",
+        "Investigate production issues, incidents and enhancement requests"
+      ],
+      "requirements": [
+        "5+ years in business analysis, technical analysis, product analysis or a similar delivery role",
+        "5+ years supporting COTS or configuration-driven enterprise software implementations",
+        "Working knowledge of balance sheets, income statements and cash flow statements",
+        "Understanding of common financial and credit-risk ratios used in lending decisions",
+        "Strong stakeholder engagement and communication skills",
+        "Financial services industry experience"
+      ],
+      "niceToHave": [
+        "Experience with lending platforms, credit adjudication or financial analysis solutions",
+        "Experience with cloud-based data pipelines and modern data platforms"
+      ],
+      "offers": [],
+      "tags": ["COTS", "Requirements", "UAT", "Jira", "Azure DevOps", "Lending"],
+      "published": true
+    },
+    {
+      "slug": "technical-analyst-credit-decisioning-isgsearch-regina",
+      "title": "Business Analyst / Technical Analyst – Credit Decisioning & Data",
+      "company": "isgSearch (for a client)",
+      "location": "Regina, SK",
+      "workMode": "Hybrid (about 60% onsite preferred)",
+      "type": "Full-time contract (Dec 2026 – Oct 2028)",
+      "category": "Business analysis",
+      "posted": "2026-11-24",
+      "source": "Indeed",
+      "applyUrl": "https://to.indeed.com/aavts97sdrnl",
+      "summary": "A lending solutions team is looking for a technical analyst to configure and improve its credit assessment and financial spreading platform, turn lending requirements into working solutions, run testing and releases, and support data modernization work. Remote is possible, but candidates in Regina who can be onsite most of the week are preferred.",
+      "responsibilities": [
+        "Configure and maintain business rules, calculations and financial spreading logic in the FIS Credit Assessment platform",
+        "Turn lending requirements into configurations, business rules and solution specifications",
+        "Define requirements, user stories and acceptance criteria with product owners and delivery teams",
+        "Support data modernization work using AWS Glue, DataHub, dbt and related tools",
+        "Contribute to data quality, governance and traceability initiatives",
+        "Manage Jira stories, defects, enhancement requests and release documentation",
+        "Coordinate releases and run functional, integration, regression and user acceptance testing",
+        "Validate releases after go-live and investigate production incidents",
+        "Take part in Agile ceremonies: sprint planning, refinement, stand-ups, reviews and retrospectives"
+      ],
+      "requirements": [
+        "5+ years as a business analyst, technical analyst, product analyst or similar",
+        "Experience with enterprise software implementations, configuration-driven applications or COTS platforms",
+        "Experience coordinating releases across development, test and production",
+        "Experience creating and running test plans, regression testing and UAT",
+        "Agile delivery experience with Jira and Azure DevOps",
+        "Working knowledge of financial statements and credit-risk ratios",
+        "Comfortable editing structured configuration files such as XML, JSON or YAML",
+        "Strong analytical, troubleshooting and communication skills"
+      ],
+      "niceToHave": [
+        "Experience with lending, credit adjudication or financial analysis systems",
+        "Cloud data platform experience, including AWS Glue",
+        "Familiarity with DataHub, dbt, data observability, ETL/ELT and Data Vault 2.0",
+        "English and French bilingualism"
+      ],
+      "offers": [],
+      "tags": ["Business analysis", "Lending", "Testing", "Jira", "AWS", "Data quality"],
+      "published": true
+    },
+    {
+      "slug": "technical-business-analyst-remote-compugen",
+      "title": "Technical Business Analyst (Remote, Saskatchewan time zone)",
+      "company": "Compugen Inc.",
+      "location": "Remote – anywhere in Canada",
+      "workMode": "Remote",
+      "type": "Fixed-term contract (4 months, possible extension through 2027)",
+      "category": "Business analysis",
+      "salary": "$55–$75 per hour",
+      "posted": "2026-11-04",
+      "source": "Indeed",
+      "applyUrl": "https://to.indeed.com/aay7bd9skrb4",
+      "summary": "Compugen is hiring three business analysts to add capacity to SGI's Auto Fund DRIVE product teams. The work is remote on Saskatchewan hours and mixes requirements work with testing support and, when needed, Scrum Master duties on a custom-built, event-based .NET microservices platform.",
+      "responsibilities": [
+        "Gather stakeholder feedback, define and refine requirements, and support discovery and planning",
+        "Help with delivery, testing and operational priorities, and track project progress and outcomes",
+        "Facilitate Agile ceremonies and act as Scrum Master when needed, removing blockers for the team",
+        "Strengthen BA coverage across product teams so competing priorities are handled with less delivery risk"
+      ],
+      "requirements": [
+        "3+ years with Azure DevOps and Scrum",
+        "Experience with Domain-Driven Design, event-based architecture and microservices",
+        "Familiarity with .NET development using Git and Visual Studio",
+        "Exposure to Azure authentication, Application Insights monitoring and automated pipelines",
+        "Experience with Jest automated testing and Azure event database services",
+        "Must describe experience on a custom-built, event-based microservices application in a modern DevOps team"
+      ],
+      "niceToHave": [
+        "Insurance industry experience",
+        "Previous work on an Agile team supporting an event-based microservices application"
+      ],
+      "offers": [
+        "Fully remote work",
+        "Employer states an inclusive hiring process with accommodation on request"
+      ],
+      "tags": ["Remote", "Agile", "Scrum Master", "Azure DevOps", "Microservices", "Insurance"],
+      "published": true
+    },
+    {
+      "slug": "sap-pp-mm-business-analyst-stella-jones",
+      "title": "Senior SAP PP/MM Business Analyst",
+      "company": "Stella-Jones",
+      "location": "Saskatoon, SK",
+      "workMode": "Remote",
+      "type": "Full-time, permanent",
+      "category": "Business analysis",
+      "posted": "2026-10-28",
+      "source": "Indeed",
+      "applyUrl": "https://to.indeed.com/aazbmtbkyqjw",
+      "summary": "Stella-Jones, a manufacturer of utility poles, railway ties and residential lumber, is rolling out SAP S/4HANA and building an internal SAP Centre of Excellence. This senior analyst will own production planning (PP) and materials management (MM) and help mature the company's sales and operations planning (S&OP).",
+      "responsibilities": [
+        "Work with operations and supply chain leaders to move planning toward an integrated, cross-functional S&OP model",
+        "Turn manufacturing and procurement workflows into scalable functional designs",
+        "Configure SAP PP (work centres, routings, BOMs, MRP) and SAP MM (procurement, inventory, valuation)",
+        "Support the ongoing S/4HANA rollout and continuous improvement",
+        "Connect IT and operations, working with business experts, plant planners and support partners",
+        "Keep data flowing between PP, MM, SD, FICO and future tools such as SAP IBP"
+      ],
+      "requirements": [
+        "7+ years of hands-on SAP functional experience in both PP and MM",
+        "Practical S/4HANA implementation or support experience",
+        "Proven experience guiding an organization through S&OP adoption",
+        "Strong knowledge of plant operations, material flow, BOMs, inventory control and demand planning",
+        "Ability to explain technical design in clear business language"
+      ],
+      "niceToHave": [
+        "Hands-on SAP IBP experience",
+        "Background in heavy manufacturing, forest products or process industries"
+      ],
+      "offers": [
+        "Extended health, dental, life and disability coverage",
+        "Annual bonus program",
+        "RRSP with a 150% company match on a 4% contribution",
+        "Share purchase program with a 25% company match"
+      ],
+      "tags": ["SAP S/4HANA", "PP/MM", "S&OP", "Manufacturing", "Remote"],
+      "published": true
+    },
+    {
+      "slug": "project-coordinator-it-infrastructure-bevertec",
+      "title": "Project Coordinator – IT Infrastructure",
+      "company": "Bevertec (for a client)",
+      "location": "Regina or Saskatoon, SK",
+      "workMode": "Onsite (travel across Saskatchewan)",
+      "type": "Contract to March 31, 2027, possible extension",
+      "category": "Project management",
+      "posted": "2026-11-17",
+      "source": "Indeed",
+      "applyUrl": "https://to.indeed.com/aawtvy7dwkqr",
+      "summary": "A Saskatchewan client needs a project coordinator to support the IT infrastructure side of capital construction and renovation projects, especially in healthcare, from planning through commissioning and handover. The role is fully onsite with travel to project sites around the province.",
+      "responsibilities": [
+        "Coordinate IT infrastructure work for capital construction, renovation and large-scale projects",
+        "Support healthcare IT projects from initial planning through commissioning and operational handover",
+        "Read and interpret electrical, telecommunications and low-voltage drawings",
+        "Travel to project locations throughout Saskatchewan"
+      ],
+      "requirements": [
+        "At least 5 years supporting IT infrastructure for capital construction, renovation or large projects",
+        "Must live in Saskatchewan and be legally entitled to work in Canada",
+        "Available full-time onsite in Regina or Saskatoon (no remote or hybrid)",
+        "Able to travel within Saskatchewan"
+      ],
+      "niceToHave": [
+        "Bachelor's degree in IT, engineering, computer science or equivalent experience",
+        "CAPM or PMP certification",
+        "5+ years managing healthcare IT projects end to end"
+      ],
+      "offers": [],
+      "tags": ["Project coordination", "IT infrastructure", "Healthcare", "CAPM", "PMP"],
+      "published": true
+    },
+    {
+      "slug": "project-manager-pederson-group-regina",
+      "title": "Project Manager – Commercial & Civil Construction",
+      "company": "The Pederson Group",
+      "location": "Regina, SK",
+      "workMode": "Onsite",
+      "type": "Full-time, permanent",
+      "category": "Project management",
+      "salary": "$90,000–$120,000 per year, plus bonus potential",
+      "posted": "2026-11-27",
+      "source": "Indeed",
+      "applyUrl": "https://to.indeed.com/aaw7yxrv8gxl",
+      "summary": "The Pederson Group is looking for a project manager to lead commercial and civil construction projects of all sizes, from early planning to close-out, delivering safely, on time, on budget and to quality, while leading coordinators and superintendents.",
+      "responsibilities": [
+        "Plan and manage several commercial and civil construction projects at once",
+        "Review contracts to manage risk and protect the company's interests",
+        "Visit sites regularly to check progress, solve problems and enforce safety",
+        "Keep scope, schedule, budget and quality on track",
+        "Identify risks early and put response plans in place",
+        "Track costs, find savings and work with finance on project reports",
+        "Lead and mentor project coordinators and superintendents, balancing team workload"
+      ],
+      "requirements": [
+        "3+ years managing commercial construction projects",
+        "Degree in construction management or civil engineering, or a related technology diploma, preferred (experience also considered)",
+        "Solid knowledge of construction processes, codes and regulations",
+        "Track record in business development and estimating",
+        "Strong leadership, communication, analytical and problem-solving skills",
+        "Comfortable with project management software and Microsoft Office",
+        "Able to travel to sites and client meetings"
+      ],
+      "niceToHave": [],
+      "offers": [
+        "Bonus potential",
+        "Medical, dental and vision benefits, 100% employer paid",
+        "Company-matched pension / RRSP"
+      ],
+      "tags": ["Construction", "Project management", "Budget", "Risk", "Leadership"],
+      "published": true
+    },
+    {
+      "slug": "project-manager-industrial-west-bird-construction",
+      "title": "Project Manager – Industrial West (Civil Infrastructure)",
+      "company": "Bird Construction",
+      "location": "Regina, SK",
+      "workMode": "Onsite",
+      "type": "Full-time",
+      "category": "Project management",
+      "posted": "2026-11-25",
+      "source": "Indeed",
+      "applyUrl": "https://to.indeed.com/aan6m7yvknxj",
+      "summary": "Bird Construction wants an experienced project manager to lead civil infrastructure projects in and around Regina, owning planning, execution, financial performance and delivery from pre-construction to completion.",
+      "responsibilities": [
+        "Lead projects from pre-construction through completion",
+        "Build and manage project plans, schedules, budgets and forecasts",
+        "Coordinate project teams, consultants, subcontractors and other stakeholders",
+        "Oversee tendering, subcontract awards, contract administration and change management",
+        "Monitor performance, identify risks and put mitigation in place",
+        "Deliver safely, on schedule, within budget and to quality standards",
+        "Mentor project team members and build client relationships"
+      ],
+      "requirements": [
+        "Degree or diploma in construction management, civil engineering or a related field, or equivalent experience",
+        "5+ years of construction project management",
+        "Proven delivery of civil infrastructure projects worth about $5M to $50M+",
+        "Strong schedule, budget, contract and team management experience",
+        "Joint venture experience",
+        "Pre-construction planning, constructability review and value engineering experience"
+      ],
+      "niceToHave": [],
+      "offers": [
+        "Employer emphasizes a safety-first, inclusive culture"
+      ],
+      "tags": ["Construction", "Civil infrastructure", "Contracts", "Change management", "Risk"],
+      "published": true
+    }
+  ]
+}
