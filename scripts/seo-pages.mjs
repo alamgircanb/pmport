@@ -280,6 +280,7 @@ const sections=[
   ['pm-calculators','Calculators','Free earned value, PERT, risk EMV, NPV/ROI, Monte Carlo and sprint capacity calculators, each with formulas and a worked example.'],
   ['pm-glossary','Glossary','More than 200 project management, agile and business analysis terms explained in plain English with examples.'],
   ['media','PMPortLive Videos','Short videos that explain one project management or business analysis concept at a time.'],
+  ['jobs','Job board','Open project management, business analysis, data and IT jobs in Saskatchewan and remote in Canada, each with full details and an apply link.'],
   ['pm-jobs-prep','JOBS Prep','Practical guidance and practice questions for project manager, PMO analyst and business analyst job interviews.'],
   ['pm-handaid','NotePad','A free online notepad: write, draw or type notes on several pages, then export them as PDF, Word, JPG or GIF.'],
   ['events','Events & Gallery','Community events, PMI South Saskatchewan activities and posts from LinkedIn and Facebook.'],
@@ -376,7 +377,7 @@ const llmGroups=[
   ['Interactive simulators',p=>p.startsWith('pm-playground')],
   ['Learning journeys',p=>p.startsWith('journeys')],
   ['Glossary',p=>p==='pm-glossary'],
-  ['More',p=>['pm-learninglink','media','pm-jobs-prep','pm-handaid','about','about-pmport'].includes(p)]
+  ['More',p=>['pm-learninglink','media','jobs','pm-jobs-prep','pm-handaid','about','about-pmport'].includes(p)]
 ];
 const llmLine=([p,pg])=>`- [${pg.title.replace(/ \| PMPORT$/,'').replace(/^PMPORT \| /,'')}](${SITE}/${p}): ${pg.description}`;
 const indexable=Object.entries(pages).filter(([p,pg])=>p&&!pg.noindex);

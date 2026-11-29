@@ -39,6 +39,8 @@ export const routes:Routes=[
   {path:'pm-tools/teams',canDeactivate:[unsaved],loadComponent:()=>import('./pages/pm-tools/pm-tools.component').then(m=>m.PMToolsComponent),data:{role:'teams'}},
   {path:'pm-tools',canDeactivate:[unsaved],loadComponent:()=>import('./pages/pm-tools/pm-tools.component').then(m=>m.PMToolsComponent),data:{role:'pm'}},
   {path:'pm-handaid',canDeactivate:[unsaved],loadComponent:()=>import('./pages/pm-handaid/pm-handaid.component').then(m=>m.PMHandAidComponent),title:'NotePad | PMPORT'},
+  {path:'jobs',loadComponent:()=>import('./pages/jobs/jobs-board.component').then(m=>m.JobsBoardComponent)},
+  {path:'jobs/:slug',data:{seoCustom:true},loadComponent:()=>import('./pages/jobs/job-detail.component').then(m=>m.JobDetailComponent)},
   {path:'pm-jobs-prep',loadComponent:()=>import('./pages/pm-jobs-prep/pm-jobs-prep.component').then(m=>m.PMJobsPrepComponent),title:'JOBS Prep | PMPORT'},
   {path:'pm-faciliter',loadComponent:()=>import('./pages/pm-faciliter/pm-faciliter.component').then(m=>m.PMFaciliterComponent)},
   {path:'pm-faciliter/pmp',loadComponent:()=>import('./pages/pm-faciliter/cert-overview.component').then(m=>m.CertOverviewComponent),data:{cert:'pmp'}},
