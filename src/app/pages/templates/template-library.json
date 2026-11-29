@@ -1,0 +1,402 @@
+[
+ {
+  "id": "project-charter",
+  "code": "P-01",
+  "name": "Project Charter",
+  "track": "predictive",
+  "phase": "Initiating",
+  "purpose": "Formally authorizes the project and the PM.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "one-page-plan",
+  "code": "P-02",
+  "name": "One-Page Project Plan",
+  "track": "predictive",
+  "phase": "Planning",
+  "purpose": "A single-page view of what, why, how and when.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "stakeholder-register",
+  "code": "P-03",
+  "name": "Stakeholder Register",
+  "track": "predictive",
+  "phase": "Initiating",
+  "purpose": "Who is affected, what they need, how to engage them.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "wbs",
+  "code": "P-04",
+  "name": "Work Breakdown Structure",
+  "track": "predictive",
+  "phase": "Planning",
+  "purpose": "Decomposes the full scope into deliverables and work packages.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "wbs-dictionary",
+  "code": "P-05",
+  "name": "WBS Dictionary",
+  "track": "predictive",
+  "phase": "Planning",
+  "purpose": "Detail behind each work package in the WBS.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "schedule",
+  "code": "P-06",
+  "name": "Project Schedule",
+  "track": "predictive",
+  "phase": "Planning",
+  "purpose": "Activities, dependencies and a week-by-week bar view.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "raci",
+  "code": "P-07",
+  "name": "RACI Matrix",
+  "track": "predictive",
+  "phase": "Planning",
+  "purpose": "Who is Responsible, Accountable, Consulted and Informed.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "communications-plan",
+  "code": "P-08",
+  "name": "Communications Management Plan",
+  "track": "predictive",
+  "phase": "Planning",
+  "purpose": "What gets communicated, to whom, how and how often.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "risk-register",
+  "code": "P-09",
+  "name": "Risk Register",
+  "track": "predictive",
+  "phase": "Planning · Monitoring",
+  "purpose": "Identified risks, their analysis and planned responses.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "issue-log",
+  "code": "P-10",
+  "name": "Issue Log",
+  "track": "predictive",
+  "phase": "Executing · Monitoring",
+  "purpose": "Problems happening now, who owns them and how they close.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "change-request",
+  "code": "P-11",
+  "name": "Change Request",
+  "track": "predictive",
+  "phase": "Monitoring & Controlling",
+  "purpose": "Proposes a change to a baseline for review by the CCB.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "status-report",
+  "code": "P-12",
+  "name": "Project Status Report",
+  "track": "predictive",
+  "phase": "Monitoring & Controlling",
+  "purpose": "Regular snapshot of health, progress and asks.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "lessons-learned",
+  "code": "P-13",
+  "name": "Lessons Learned Register",
+  "track": "predictive",
+  "phase": "All phases",
+  "purpose": "Knowledge to repeat or avoid, captured as you go.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "closure-report",
+  "code": "P-14",
+  "name": "Project Closure Report",
+  "track": "predictive",
+  "phase": "Closing",
+  "purpose": "Confirms acceptance, final performance and handover.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "product-vision-board",
+  "code": "A-01",
+  "name": "Product Vision Board",
+  "track": "agile",
+  "phase": "Vision",
+  "purpose": "Shared picture of who the product serves and why.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "product-backlog",
+  "code": "A-02",
+  "name": "Product Backlog",
+  "track": "agile",
+  "phase": "Backlog",
+  "purpose": "Ordered list of everything the product might need.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "user-story-cards",
+  "code": "A-03",
+  "name": "User Story Cards",
+  "track": "agile",
+  "phase": "Backlog",
+  "purpose": "Three cut-out cards for writing and refining stories.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "sprint-planning",
+  "code": "A-04",
+  "name": "Sprint Planning",
+  "track": "agile",
+  "phase": "Sprint",
+  "purpose": "Why, what and how for the coming sprint.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "task-board",
+  "code": "A-05",
+  "name": "Sprint Backlog Task Board",
+  "track": "agile",
+  "phase": "Sprint",
+  "purpose": "Visual plan of tasks for the sprint.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "burndown",
+  "code": "A-06",
+  "name": "Sprint Burndown Chart",
+  "track": "agile",
+  "phase": "Sprint",
+  "purpose": "Remaining work plotted each day of the sprint.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "standup-log",
+  "code": "A-07",
+  "name": "Daily Scrum Log",
+  "track": "agile",
+  "phase": "Sprint",
+  "purpose": "15-minute check of progress toward the sprint goal.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "sprint-review",
+  "code": "A-08",
+  "name": "Sprint Review",
+  "track": "agile",
+  "phase": "Sprint",
+  "purpose": "Inspect the increment with stakeholders and adapt.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "retrospective",
+  "code": "A-09",
+  "name": "Sprint Retrospective",
+  "track": "agile",
+  "phase": "Sprint",
+  "purpose": "Improve how the team works, one sprint at a time.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "definition-of-done",
+  "code": "A-10",
+  "name": "Definition of Ready and Done",
+  "track": "agile",
+  "phase": "Team agreements",
+  "purpose": "Shared quality bar before and after work.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "release-plan",
+  "code": "A-11",
+  "name": "Release Plan",
+  "track": "agile",
+  "phase": "Release",
+  "purpose": "Which epics and features land in which sprint.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "working-agreement",
+  "code": "A-12",
+  "name": "Team Working Agreement",
+  "track": "agile",
+  "phase": "Team agreements",
+  "purpose": "How we work together, written by the team.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "business-case",
+  "code": "B-01",
+  "name": "Business Case",
+  "track": "ba",
+  "phase": "Needs assessment",
+  "purpose": "Justifies investment by comparing options.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "ba-plan",
+  "code": "B-02",
+  "name": "Business Analysis Plan",
+  "track": "ba",
+  "phase": "Planning",
+  "purpose": "How analysis will be done, by whom and when.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "stakeholder-analysis",
+  "code": "B-03",
+  "name": "Stakeholder Analysis",
+  "track": "ba",
+  "phase": "Planning",
+  "purpose": "Maps power and interest to pick an engagement approach.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "elicitation-record",
+  "code": "B-04",
+  "name": "Elicitation Plan and Record",
+  "track": "ba",
+  "phase": "Elicitation",
+  "purpose": "Prepare a session and capture what came out of it.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "swot",
+  "code": "B-05",
+  "name": "SWOT Analysis",
+  "track": "ba",
+  "phase": "Strategy analysis",
+  "purpose": "Internal strengths and weaknesses, external opportunities and threats.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "brd",
+  "code": "B-06",
+  "name": "Business Requirements Document",
+  "track": "ba",
+  "phase": "Requirements analysis",
+  "purpose": "What the business needs, before any solution design.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "rtm",
+  "code": "B-07",
+  "name": "Requirements Traceability Matrix",
+  "track": "ba",
+  "phase": "Traceability",
+  "purpose": "Links each requirement to its source, design and test.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "use-case",
+  "code": "B-08",
+  "name": "Use Case Specification",
+  "track": "ba",
+  "phase": "Requirements analysis",
+  "purpose": "How an actor achieves a goal with the system.",
+  "landscape": false,
+  "example": false
+ },
+ {
+  "id": "process-map",
+  "code": "B-09",
+  "name": "Process Map (Swimlane)",
+  "track": "ba",
+  "phase": "Strategy analysis",
+  "purpose": "Who does what, in what order, across roles.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "gap-analysis",
+  "code": "B-10",
+  "name": "Gap Analysis",
+  "track": "ba",
+  "phase": "Strategy analysis",
+  "purpose": "From current state to future state, and what closes the gap.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "root-cause",
+  "code": "B-11",
+  "name": "Root Cause Analysis",
+  "track": "ba",
+  "phase": "Needs assessment",
+  "purpose": "Fishbone and 5 Whys to find the real cause.",
+  "landscape": true,
+  "example": false
+ },
+ {
+  "id": "example-charter",
+  "code": "P-01 · Example",
+  "name": "Project Charter",
+  "track": "predictive",
+  "phase": "Initiating",
+  "purpose": "Formally authorizes the project and the PM.",
+  "landscape": false,
+  "example": true
+ },
+ {
+  "id": "example-sprint-planning",
+  "code": "A-04 · Example",
+  "name": "Sprint Planning",
+  "track": "agile",
+  "phase": "Sprint",
+  "purpose": "Why, what and how for the coming sprint.",
+  "landscape": false,
+  "example": true
+ },
+ {
+  "id": "example-rtm",
+  "code": "B-07 · Example",
+  "name": "Requirements Traceability Matrix",
+  "track": "ba",
+  "phase": "Traceability",
+  "purpose": "Links each requirement to its source, design and test.",
+  "landscape": true,
+  "example": true
+ }
+]

@@ -327,6 +327,12 @@
   "title": "Free Project Management Calculators | PMPORT",
   "description": "Free project management calculators: earned value, PERT, risk EMV, NPV/ROI/IRR, Monte Carlo schedule risk, sprint capacity and communication channels."
  },
+ "pm-templates": {
+  "label": "Printable templates",
+  "title": "Free Project Management Templates (PDF) | PMPORT",
+  "description": "37 free printable project management templates: charter, risk register, RACI, WBS, sprint planning, retrospective, BRD, RTM and use case, plus examples.",
+  "published": "2026-11-29"
+ },
  "pm-calculators/earned-value-calculator": {
   "label": "Earned Value Calculator",
   "title": "Earned Value (EVM) Calculator: CPI, SPI, EAC | PMPORT",
