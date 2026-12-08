@@ -1,4 +1,6 @@
-export interface WorkItem{title:string;description?:string;repositoryUrl?:string;priority:number}
+// type/course/term/highlight/tags are optional so older entries still work.
+// featured:true also shows the item in "Recent final projects" at the top of the Portfolio page.
+export interface WorkItem{title:string;description?:string;repositoryUrl?:string;priority:number;type?:string;course?:string;term?:string;highlight?:string;tags?:string[];featured?:boolean}
 export interface PortfolioArea{id:string;number:string;category:string;description:string;tools:string[];workItems:WorkItem[];image:string;imageAlt:string;priority:number}
 export interface MediaVideo{id:string;title:string;description:string;youtubeVideoId:string;priority:number;published:boolean}
 export interface EventItem{title:string;date:string;description:string;image:string;imageAlt:string;repositoryUrl?:string;priority:number}
