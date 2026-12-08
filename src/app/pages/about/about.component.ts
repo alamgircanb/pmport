@@ -20,7 +20,7 @@ interface AboutVideo {title:string;description:string;youtubeVideoId:string}
         <article class="card"><h2>What I bring</h2><ul class="values"><li>Project coordination and scheduling</li><li>Business analysis (BRD/FRD, UAT)</li><li>Stakeholder facilitation</li><li>Data analysis and dashboards (SQL, Python, Power BI)</li><li>Vendor coordination and user training</li></ul></article>
       </div>
 <section class="section-block"><div class="grid three"><article class="card"><h3>12+ years</h3><p class="muted">Program and project experience</p></article><article class="card"><h3>3 programs</h3><p class="muted">BBA · MBA · BIS</p></article><article class="card"><h3>PMP® · CSM® · ITIL® v5</h3><p class="muted">Professional certifications</p></article></div></section>
-      <div class="actions"><a class="button primary" routerLink="/education">View education</a><a class="button secondary" routerLink="/credentials">View credentials</a></div>
+      <div class="actions"><a class="button primary" routerLink="/portfolio">View portfolio</a><a class="button secondary" routerLink="/education">View education</a><a class="button secondary" routerLink="/credentials">View credentials</a></div>
 
       <!-- Change the live or recorded YouTube video in public/data/about-video.json. -->
       <section class="about-video section-block">

@@ -33,3 +33,6 @@
 .toast button{margin-left:auto;background:none;border:0;color:#9db1c7;font-size:1.3rem;cursor:pointer;padding:0 .2rem;min-width:28px;min-height:28px}
 @keyframes toast-in{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:reduce){.toast{animation:none}}
+
+/* Direct Portfolio link in the sidebar so visitors do not have to open "About Alamgir". */
+.nav-portfolio{color:#49cce1!important;font-weight:700}
