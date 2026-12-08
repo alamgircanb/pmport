@@ -1,62 +1,263 @@
 [
   {
-    "id":"business-analysis-data-analytics",
-    "number":"01",
-    "category":"Business Analysis, Data Analytics & Intelligence",
-    "description":"Turning business needs and operational data into clear requirements, useful insights and decision-ready reporting.",
-    "tools":["Business analysis","Power BI","Excel","SQL","Python"],
-    "image":"power-bi-project-presentation.webp",
-    "imageAlt":"Alamgir presenting a project progress dashboard to his team",
-    "priority":1,
-    "workItems":[
-      {"title":"Executive Power BI Dashboard","description":"Dashboard and business-intelligence portfolio work.","repositoryUrl":"https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/Final%20Project_SSIS_SQL_PowerBI_Final","priority":1},
-      {"title":"Wine Classification Model","description":"Applied machine-learning classification work.","repositoryUrl":"https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/blob/main/MachineLearning%26DeepLearning/Wine_Classification_EDA%20and%20RegressionModel.ipynb","priority":2},
-      {"title":"Data Modelling and Cleaning","description":"Data preparation, modelling and analysis work.","repositoryUrl":"https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/DataScienceBasicsProject","priority":3}
+    "id": "business-analysis-data-analytics",
+    "number": "01",
+    "category": "Business Analysis, Data Analytics & Intelligence",
+    "description": "Turning business needs and operational data into clear requirements, useful insights and decision-ready reporting.",
+    "tools": [
+      "Business analysis",
+      "Power BI",
+      "Excel",
+      "SQL",
+      "Python"
+    ],
+    "image": "power-bi-project-presentation.webp",
+    "imageAlt": "Alamgir presenting a project progress dashboard to his team",
+    "priority": 1,
+    "workItems": [
+      {
+        "title": "Telecom Customer Churn Prediction",
+        "description": "Capstone comparing Logistic Regression, Random Forest and a Keras neural network on 7,043 telecom customers, ending with a cost-based retention recommendation.",
+        "repositoryUrl": "https://github.com/hossain8078/Machine-Learning-and-Deep-Learning",
+        "type": "Capstone",
+        "course": "ANLT 202 · Machine Learning & Deep Learning",
+        "term": "Fall 2026",
+        "highlight": "ROC-AUC 0.84 · top churn drivers identified",
+        "tags": [
+          "Python",
+          "scikit-learn",
+          "Keras",
+          "Colab"
+        ],
+        "featured": true,
+        "priority": 1
+      },
+      {
+        "title": "Executive Power BI Dashboard",
+        "description": "Dashboard and business-intelligence portfolio work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/Final%20Project_SSIS_SQL_PowerBI_Final",
+        "priority": 2
+      },
+      {
+        "title": "Wine Classification Model",
+        "description": "Applied machine-learning classification work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/blob/main/MachineLearning%26DeepLearning/Wine_Classification_EDA%20and%20RegressionModel.ipynb",
+        "priority": 3
+      },
+      {
+        "title": "Data Modelling and Cleaning",
+        "description": "Data preparation, modelling and analysis work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/DataScienceBasicsProject",
+        "priority": 4
+      }
     ]
   },
   {
-    "id":"it-systems-development",
-    "number":"02",
-    "category":"IT & Systems Development",
-    "description":"Designing and developing practical applications, APIs and connected systems using layered, maintainable approaches.",
-    "tools":[".NET 9","REST APIs","Java","SQL"],
-    "image":"it-systems-development.webp",
-    "imageAlt":"Information technology and systems development project work",
-    "priority":2,
-    "workItems":[
-      {"title":"Wide World Importers REST API","description":"Layered API using controllers, services, repositories, DTOs and a database context.","repositoryUrl":"https://github.com/alamgircanb/IT-Systems-Development","priority":1},
-      {"title":"EyeMax Cinemas Web Application","description":"Web application development project.","repositoryUrl":"https://github.com/alamgircanb/IT-Systems-Development/tree/main/ASP.NET_MVC_WEB%20Application","priority":2},
-      {"title":"Java Client–Server Application","description":"Java client-server and data-structure work.","repositoryUrl":"https://github.com/alamgircanb/IT-Systems-Development/tree/main/ProgrammingWithJava/3.JavaAdvance/FinalProject/FinalProject/src/finalproject","priority":3}
+    "id": "it-systems-development",
+    "number": "02",
+    "category": "IT & Systems Development",
+    "description": "Designing and developing practical applications, APIs and connected systems using layered, maintainable approaches.",
+    "tools": [
+      ".NET 9",
+      "REST APIs",
+      "Java",
+      "SQL"
+    ],
+    "image": "it-systems-development.webp",
+    "imageAlt": "Information technology and systems development project work",
+    "priority": 2,
+    "workItems": [
+      {
+        "title": "WWI Customer Order Portal API",
+        "description": "Team DevOps project (Sprint Connect): a layered .NET 9 Web API where customers search their orders and track delivery status. I owned the repository, GitHub Actions workflow and pull request reviews.",
+        "repositoryUrl": "https://github.com/hossain8078/COMP268Final",
+        "type": "Final project",
+        "course": "COMP 268 · Enterprise Application Development 2",
+        "term": "Fall 2026",
+        "highlight": "CI with GitHub Actions · user stories with acceptance criteria",
+        "tags": [
+          "C#",
+          ".NET 9",
+          "EF Core",
+          "GitHub Actions"
+        ],
+        "featured": true,
+        "priority": 1
+      },
+      {
+        "title": "Serverless Image Processing Pipeline",
+        "description": "AWS application that turns uploaded images into thumbnails: S3 triggers a Step Functions state machine that runs a Pillow Lambda, with logs in CloudWatch. Includes a demo video and user manual.",
+        "repositoryUrl": "https://github.com/hossain8078/serverless-image-processing-pipeline",
+        "type": "Capstone",
+        "course": "Cloud Computing",
+        "term": "Fall 2026",
+        "highlight": "Deployed with AWS SAM · unit-tested",
+        "tags": [
+          "AWS",
+          "Lambda",
+          "Step Functions",
+          "Python"
+        ],
+        "featured": true,
+        "priority": 2
+      },
+      {
+        "title": "Java Client–Server Chat Application",
+        "description": "Multi-user chat built on an OCSF-style framework: one server, many threaded clients, chat rooms, private messages and both console and Swing GUI clients.",
+        "repositoryUrl": "https://github.com/hossain8078/COM258Final",
+        "type": "Final project",
+        "course": "COMP 258 · Data Structures & Frameworks",
+        "term": "Fall 2026",
+        "highlight": "Multi-threaded TCP server · rooms and private messages",
+        "tags": [
+          "Java",
+          "Sockets",
+          "Swing",
+          "Threads"
+        ],
+        "featured": true,
+        "priority": 3
+      },
+      {
+        "title": "Wide World Importers REST API",
+        "description": "Layered API using controllers, services, repositories, DTOs and a database context.",
+        "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development",
+        "priority": 4
+      },
+      {
+        "title": "EyeMax Cinemas Web Application",
+        "description": "Web application development project.",
+        "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development/tree/main/ASP.NET_MVC_WEB%20Application",
+        "priority": 5
+      },
+      {
+        "title": "Java Client–Server Application",
+        "description": "Java client-server and data-structure work.",
+        "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development/tree/main/ProgrammingWithJava/3.JavaAdvance/FinalProject/FinalProject/src/finalproject",
+        "priority": 6
+      }
     ]
   },
   {
-    "id":"project-program-change-leadership",
-    "number":"03",
-    "category":"Project, Program & Change Leadership",
-    "description":"Aligning stakeholders, resources, risks and reporting so complex initiatives move from planning to measurable results.",
-    "tools":["PMP","Agile","Waterfall","Stakeholders","Change"],
-    "image":"pm_pg_leadership.webp",
-    "imageAlt":"Project, program and change leadership in a collaborative setting",
-    "priority":3,
-    "workItems":[
-      {"title":"Reporting Process Redesign","description":"Reporting and operational-process improvement work.","repositoryUrl":"https://github.com/hossain8078","priority":1},
-      {"title":"Multi-Partner Program Delivery","description":"Program delivery and governance experience.","repositoryUrl":"https://github.com/hossain8078","priority":2},
-      {"title":"Stakeholder and Vendor Coordination","description":"Stakeholder, vendor and delivery coordination work.","repositoryUrl":"https://github.com/hossain8078","priority":3}
+    "id": "project-program-change-leadership",
+    "number": "03",
+    "category": "Project, Program & Change Leadership",
+    "description": "Aligning stakeholders, resources, risks and reporting so complex initiatives move from planning to measurable results.",
+    "tools": [
+      "PMP",
+      "Agile",
+      "Waterfall",
+      "Stakeholders",
+      "Change"
+    ],
+    "image": "pm_pg_leadership.webp",
+    "imageAlt": "Project, program and change leadership in a collaborative setting",
+    "priority": 3,
+    "workItems": [
+      {
+        "title": "Agile Artifact Templates",
+        "description": "Ready-to-use Excel templates for agile project managers in nine categories, from product requirements and planning to Scrum, Kanban, XP and scaled-agile artifacts, with a master index.",
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership/tree/main/Agile%20artifact%20Templates",
+        "type": "Templates",
+        "tags": [
+          "Scrum",
+          "Kanban",
+          "Excel"
+        ],
+        "priority": 1
+      },
+      {
+        "title": "Reporting Process Redesign",
+        "description": "Reporting and operational-process improvement work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
+        "priority": 2
+      },
+      {
+        "title": "Multi-Partner Program Delivery",
+        "description": "Program delivery and governance experience.",
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
+        "priority": 3
+      },
+      {
+        "title": "Stakeholder and Vendor Coordination",
+        "description": "Stakeholder, vendor and delivery coordination work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
+        "priority": 4
+      }
     ]
   },
   {
-    "id":"academic-projects-applied-learning",
-    "number":"04",
-    "category":"Academic Projects & Applied Learning",
-    "description":"Applying Business Information Systems concepts through practical assignments that connect analysis, technology and business value.",
-    "tools":["BIS","Systems analysis","Research","Teamwork"],
-    "image":"aca_pro_al.webp",
-    "imageAlt":"Md Alamgir Hossain representing academic projects and applied learning",
-    "priority":4,
-    "workItems":[
-      {"title":"Business Information Systems Coursework","description":"BIS coursework, technical labs and applied projects.","repositoryUrl":"https://github.com/alamgircanb","priority":1},
-      {"title":"Systems Analysis and Requirements Exercises","description":"Systems analysis and requirements-management work.","repositoryUrl":"https://github.com/alamgircanb","priority":2},
-      {"title":"Technical Labs and Team Projects","description":"Development, data, cloud and team projects.","repositoryUrl":"https://github.com/alamgircanb","priority":3}
+    "id": "academic-projects-applied-learning",
+    "number": "04",
+    "category": "Academic Projects & Applied Learning",
+    "description": "Applying Business Information Systems concepts through practical assignments that connect analysis, technology and business value.",
+    "tools": [
+      "BIS",
+      "Systems analysis",
+      "Research",
+      "Teamwork"
+    ],
+    "image": "aca_pro_al.webp",
+    "imageAlt": "Md Alamgir Hossain representing academic projects and applied learning",
+    "priority": 4,
+    "workItems": [
+      {
+        "title": "Machine Learning Labs 1–7",
+        "description": "Graded notebooks from classification and regression to tuning, pipelines, a CIFAR-10 CNN and cloud deployment research.",
+        "repositoryUrl": "https://github.com/hossain8078/Machine-Learning-and-Deep-Learning/tree/main/labs",
+        "type": "Labs",
+        "course": "ANLT 202",
+        "term": "Fall 2026",
+        "tags": [
+          "Python",
+          "Jupyter"
+        ],
+        "priority": 1
+      },
+      {
+        "title": "Data Structures Labs",
+        "description": "One NetBeans launcher for generic collections, linked lists, recursion, algorithm efficiency and binary search trees.",
+        "repositoryUrl": "https://github.com/hossain8078/COMP285Labs",
+        "type": "Labs",
+        "course": "COMP 258",
+        "term": "Fall 2026",
+        "tags": [
+          "Java",
+          "Algorithms"
+        ],
+        "priority": 2
+      },
+      {
+        "title": "Programming Concepts – Java",
+        "description": "Labs that grow one banking program step by step, plus a multi-threaded client/server final project for a SQL Server song database.",
+        "repositoryUrl": "https://github.com/hossain8078/ProgrammingConceptGit",
+        "type": "Coursework",
+        "course": "COMP 233",
+        "term": "Winter 2026",
+        "tags": [
+          "Java",
+          "SQL Server"
+        ],
+        "priority": 3
+      },
+      {
+        "title": "Business Information Systems Coursework",
+        "description": "BIS coursework, technical labs and applied projects.",
+        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
+        "priority": 4
+      },
+      {
+        "title": "Systems Analysis and Requirements Exercises",
+        "description": "Systems analysis and requirements-management work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
+        "priority": 5
+      },
+      {
+        "title": "Technical Labs and Team Projects",
+        "description": "Development, data, cloud and team projects.",
+        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
+        "priority": 6
+      }
     ]
   }
 ]
