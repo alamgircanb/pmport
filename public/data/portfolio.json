@@ -155,22 +155,34 @@
     "priority": 3,
     "workItems": [
       {
+        "title": "Agile Artifact Templates",
+        "description": "Ready-to-use Excel templates for agile project managers in nine categories, from product requirements and planning to Scrum, Kanban, XP and scaled-agile artifacts, with a master index.",
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership/tree/main/Agile%20artifact%20Templates",
+        "type": "Templates",
+        "tags": [
+          "Scrum",
+          "Kanban",
+          "Excel"
+        ],
+        "priority": 1
+      },
+      {
         "title": "Reporting Process Redesign",
         "description": "Reporting and operational-process improvement work.",
-        "repositoryUrl": "https://github.com/hossain8078",
-        "priority": 1
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
+        "priority": 2
       },
       {
         "title": "Multi-Partner Program Delivery",
         "description": "Program delivery and governance experience.",
-        "repositoryUrl": "https://github.com/hossain8078",
-        "priority": 2
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
+        "priority": 3
       },
       {
         "title": "Stakeholder and Vendor Coordination",
         "description": "Stakeholder, vendor and delivery coordination work.",
-        "repositoryUrl": "https://github.com/hossain8078",
-        "priority": 3
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
+        "priority": 4
       }
     ]
   },
@@ -231,19 +243,19 @@
       {
         "title": "Business Information Systems Coursework",
         "description": "BIS coursework, technical labs and applied projects.",
-        "repositoryUrl": "https://github.com/alamgircanb",
+        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
         "priority": 4
       },
       {
         "title": "Systems Analysis and Requirements Exercises",
         "description": "Systems analysis and requirements-management work.",
-        "repositoryUrl": "https://github.com/alamgircanb",
+        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
         "priority": 5
       },
       {
         "title": "Technical Labs and Team Projects",
         "description": "Development, data, cloud and team projects.",
-        "repositoryUrl": "https://github.com/alamgircanb",
+        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
         "priority": 6
       }
     ]
