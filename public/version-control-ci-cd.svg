@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="t">
+<title id="t">Git branches merging into main and flowing through a build, test and deploy pipeline</title>
+<rect width="640" height="480" rx="18" fill="#06182c"/>
+<g fill="none" stroke-width="6" stroke-linecap="round">
+<path d="M60 150H580" stroke="#49cce1"/>
+<path d="M120 150C160 150 160 90 200 90H300C340 90 340 150 380 150" stroke="#f4a259"/>
+<path d="M240 150C280 150 280 210 320 210H420C460 210 460 150 500 150" stroke="#a78bfa"/>
+</g>
+<g stroke="#06182c" stroke-width="4">
+<circle cx="60" cy="150" r="13" fill="#49cce1"/><circle cx="120" cy="150" r="13" fill="#49cce1"/>
+<circle cx="200" cy="90" r="11" fill="#f4a259"/><circle cx="250" cy="90" r="11" fill="#f4a259"/><circle cx="300" cy="90" r="11" fill="#f4a259"/>
+<circle cx="240" cy="150" r="13" fill="#49cce1"/><circle cx="380" cy="150" r="15" fill="#49cce1"/>
+<circle cx="320" cy="210" r="11" fill="#a78bfa"/><circle cx="370" cy="210" r="11" fill="#a78bfa"/><circle cx="420" cy="210" r="11" fill="#a78bfa"/>
+<circle cx="500" cy="150" r="15" fill="#49cce1"/><circle cx="580" cy="150" r="13" fill="#49cce1"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="15">
+<text x="36" y="120" fill="#49cce1">main</text>
+<text x="190" y="66" fill="#f4a259">feature/…</text>
+<text x="310" y="246" fill="#a78bfa">fix/…</text>
+<text x="352" y="126" fill="#d4e3f1" font-size="13">PR ✓</text>
+<text x="472" y="126" fill="#d4e3f1" font-size="13">PR ✓</text>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="17" text-anchor="middle">
+<rect x="48" y="310" width="120" height="64" rx="12" fill="#0b2340" stroke="#23496f" stroke-width="2"/><text x="108" y="348" fill="#d4e3f1">Build</text>
+<rect x="196" y="310" width="120" height="64" rx="12" fill="#0b2340" stroke="#23496f" stroke-width="2"/><text x="256" y="348" fill="#d4e3f1">Test</text>
+<rect x="344" y="310" width="120" height="64" rx="12" fill="#0b2340" stroke="#23496f" stroke-width="2"/><text x="404" y="348" fill="#d4e3f1">Preview</text>
+<rect x="492" y="310" width="120" height="64" rx="12" fill="#49cce1"/><text x="552" y="348" fill="#031220">Deploy</text>
+<path d="M172 342h18M320 342h18M468 342h18" stroke="#49cce1" stroke-width="4"/>
+<text x="320" y="430" fill="#7f9ab4" font-size="15" font-weight="600">every pull request runs the pipeline before it reaches main</text>
+</g>
+</svg>

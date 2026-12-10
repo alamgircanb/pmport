@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="t">
+<title id="t">A user story card with acceptance criteria linked through a traceability matrix to design and tests</title>
+<rect width="640" height="480" rx="18" fill="#06182c"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="40" y="50" width="250" height="190" rx="14" fill="#0b2340" stroke="#a78bfa" stroke-width="3"/>
+<text x="62" y="86" fill="#a78bfa" font-size="15" font-weight="800">USER STORY</text>
+<text x="62" y="114" fill="#d4e3f1" font-size="14">As a customer, I want to</text>
+<text x="62" y="134" fill="#d4e3f1" font-size="14">see my order status…</text>
+<g fill="#bff0c8" font-size="14" font-weight="700"><text x="62" y="170">✓ AC1</text><text x="62" y="194">✓ AC2</text><text x="62" y="218">✓ AC3</text></g>
+<rect x="350" y="50" width="250" height="190" rx="14" fill="#0b2340" stroke="#49cce1" stroke-width="3"/>
+<text x="372" y="86" fill="#49cce1" font-size="15" font-weight="800">PROCESS MODEL</text>
+<g fill="none" stroke="#49cce1" stroke-width="3"><rect x="372" y="112" width="70" height="34" rx="6"/><rect x="508" y="112" width="70" height="34" rx="6"/><path d="M475 150l22 22-22 22-22-22z"/><path d="M442 129h66M475 146v4M475 194v18"/></g>
+<rect x="40" y="280" width="560" height="160" rx="14" fill="#0b2340" stroke="#23496f" stroke-width="2"/>
+<text x="62" y="314" fill="#f4a259" font-size="15" font-weight="800">TRACEABILITY MATRIX</text>
+<g font-size="13" font-weight="700" fill="#7f9ab4"><text x="62" y="346">Requirement</text><text x="252" y="346">Design</text><text x="392" y="346">Build</text><text x="512" y="346">Test</text></g>
+<g stroke="#23496f" stroke-width="1.5"><path d="M58 356h524M58 388h524"/></g>
+<g font-size="14" fill="#d4e3f1"><text x="62" y="378">US1 · AC1–AC7</text><text x="62" y="412">US2 · AC1–AC8</text></g>
+<g fill="#bff0c8" font-size="16" font-weight="800"><text x="262" y="378">✓</text><text x="402" y="378">✓</text><text x="522" y="378">✓</text><text x="262" y="412">✓</text><text x="402" y="412">✓</text><text x="522" y="412">✓</text></g>
+<path d="M165 240v40M475 240v40" stroke="#7f9ab4" stroke-width="3" stroke-dasharray="6 6"/>
+</g>
+</svg>

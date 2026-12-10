@@ -220,10 +220,32 @@
     "published": true
   },
   {
+    "id": "portfolio-systems-analysis-requirements",
+    "label": "Portfolio · Selected work",
+    "title": "Systems Analysis & Requirements Management",
+    "description": "User stories with testable acceptance criteria, process models and requirements traced through design, build and test.",
+    "image": "systems-analysis-requirements.svg",
+    "alt": "A user story with acceptance criteria traced through a requirements traceability matrix",
+    "path": "/portfolio",
+    "action": "Explore portfolio",
+    "published": true
+  },
+  {
+    "id": "portfolio-version-control-ci-cd",
+    "label": "Portfolio · Selected work",
+    "title": "Version Control & CI/CD",
+    "description": "Git branches, reviewed pull requests and automated pipelines that build, check and deploy every change.",
+    "image": "version-control-ci-cd.svg",
+    "alt": "Git branches merging into main through a build, test, preview and deploy pipeline",
+    "path": "/portfolio",
+    "action": "Explore portfolio",
+    "published": true
+  },
+  {
     "id": "portfolio-business-analysis-data-analytics",
     "label": "Portfolio · Selected work",
-    "title": "Business Analysis, Data Analytics & Intelligence",
-    "description": "Turning business needs and operational data into clear requirements, useful insights and decision-ready reporting.",
+    "title": "Data Analytics & Business Intelligence",
+    "description": "Turning operational data into useful insights, predictive models and decision-ready reporting.",
     "image": "power-bi-project-presentation.webp",
     "alt": "Alamgir presenting a project progress dashboard to his team",
     "path": "/portfolio",
