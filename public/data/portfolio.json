@@ -1,60 +1,168 @@
 [
   {
-    "id": "business-analysis-data-analytics",
+    "id": "systems-analysis-requirements",
     "number": "01",
-    "category": "Business Analysis, Data Analytics & Intelligence",
-    "description": "Turning business needs and operational data into clear requirements, useful insights and decision-ready reporting.",
+    "category": "Systems Analysis & Requirements Management",
+    "description": "Eliciting needs, writing user stories with testable acceptance criteria, modelling processes and tracing every requirement through design, build and test.",
     "tools": [
-      "Business analysis",
-      "Power BI",
-      "Excel",
-      "SQL",
-      "Python"
+      "User stories",
+      "Acceptance criteria",
+      "Traceability (RTM)",
+      "Use cases",
+      "Process modelling"
     ],
-    "image": "power-bi-project-presentation.webp",
-    "imageAlt": "Alamgir presenting a project progress dashboard to his team",
+    "image": "systems-analysis-requirements.svg",
+    "imageAlt": "A user story with acceptance criteria traced through a requirements traceability matrix",
     "priority": 1,
+    "views": [
+      "course",
+      "professional"
+    ],
     "workItems": [
       {
-        "title": "Telecom Customer Churn Prediction",
-        "description": "Capstone comparing Logistic Regression, Random Forest and a Keras neural network on 7,043 telecom customers, ending with a cost-based retention recommendation.",
-        "repositoryUrl": "https://github.com/hossain8078/Machine-Learning-and-Deep-Learning",
-        "type": "Capstone",
-        "course": "ANLT 202 · Machine Learning & Deep Learning",
+        "title": "User Stories and Acceptance Criteria: Customer Order Portal",
+        "description": "Documented the product vision and two user stories for a Wide World Importers self-service portal, each with numbered acceptance criteria (7 for order search, 8 for delivery status), status rules mapped to the source data, and a backlog for the next story.",
+        "repositoryUrl": "https://github.com/hossain8078/COMP268Final#project-vision",
+        "type": "Requirements",
+        "course": "COMP 268 · Enterprise Application Development 2",
         "term": "Fall 2026",
-        "highlight": "ROC-AUC 0.84 · top churn drivers identified",
+        "highlight": "US1 and US2 · 15 testable acceptance criteria",
         "tags": [
-          "Python",
-          "scikit-learn",
-          "Keras",
-          "Colab"
+          "User stories",
+          "Acceptance criteria",
+          "Backlog"
         ],
-        "featured": true,
         "priority": 1
       },
       {
-        "title": "Executive Power BI Dashboard",
-        "description": "Dashboard and business-intelligence portfolio work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/Final%20Project_SSIS_SQL_PowerBI_Final",
+        "title": "Requirements Traceability: Serverless Capstone",
+        "description": "Mapped every assignment requirement to the AWS resource that meets it, documented the architecture as a Mermaid flow and recorded design decisions alongside a user manual.",
+        "repositoryUrl": "https://github.com/hossain8078/serverless-image-processing-pipeline#how-it-meets-the-requirements",
+        "type": "Traceability",
+        "course": "Cloud Computing",
+        "term": "Fall 2026",
+        "tags": [
+          "Traceability",
+          "Architecture",
+          "Documentation"
+        ],
         "priority": 2
       },
       {
-        "title": "Wine Classification Model",
-        "description": "Applied machine-learning classification work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/blob/main/MachineLearning%26DeepLearning/Wine_Classification_EDA%20and%20RegressionModel.ipynb",
+        "title": "Business Analysis Template Library",
+        "description": "Eleven printable BA templates I designed for PMPORT, including a Business Requirements Document, Requirements Traceability Matrix, Use Case Specification, Elicitation Plan, Swimlane Process Map and Gap Analysis, with a worked example.",
+        "repositoryUrl": "https://pmport.ca/pm-templates",
+        "type": "Templates",
+        "highlight": "BRD · RTM · use cases · process maps",
+        "tags": [
+          "Business analysis",
+          "PDF"
+        ],
         "priority": 3
       },
       {
-        "title": "Data Modelling and Cleaning",
-        "description": "Data preparation, modelling and analysis work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/DataScienceBasicsProject",
+        "title": "Agile Product and Requirements Templates",
+        "description": "Excel templates for epics, features, user stories, acceptance criteria, business rules, use cases, non-functional requirements, personas, story maps and a requirements traceability matrix.",
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership/tree/main/Agile%20artifact%20Templates/01_Product_and_Requirements",
+        "type": "Templates",
+        "tags": [
+          "Excel",
+          "Requirements"
+        ],
+        "priority": 4
+      },
+      {
+        "title": "Systems Analysis and Requirements Exercises",
+        "description": "Systems analysis and requirements-management coursework.",
+        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
+        "priority": 5
+      }
+    ]
+  },
+  {
+    "id": "version-control-ci-cd",
+    "number": "02",
+    "category": "Version Control & CI/CD",
+    "description": "Running work through Git branches and reviewed pull requests, with automated pipelines that build, check and deploy every change.",
+    "tools": [
+      "Git",
+      "GitHub",
+      "GitHub Actions",
+      "Pull requests",
+      "Vercel",
+      "AWS SAM"
+    ],
+    "image": "version-control-ci-cd.svg",
+    "imageAlt": "Git branches merging into main through a build, test, preview and deploy pipeline",
+    "priority": 2,
+    "views": [
+      "course",
+      "professional"
+    ],
+    "workItems": [
+      {
+        "title": "GitHub Actions CI Pipeline for a .NET 9 API",
+        "description": "Built the team's workflow: on every push and pull request to main it restores, builds in Release, fails on formatting drift with dotnet format --verify-no-changes, publishes the API and uploads it as a build artifact. It can also be run on demand.",
+        "repositoryUrl": "https://github.com/hossain8078/COMP268Final/blob/main/.github/workflows/main.yml",
+        "type": "CI pipeline",
+        "course": "COMP 268 · Enterprise Application Development 2",
+        "term": "Fall 2026",
+        "highlight": "Build · format check · publish · artifact",
+        "tags": [
+          "GitHub Actions",
+          "YAML",
+          ".NET 9"
+        ],
+        "priority": 1
+      },
+      {
+        "title": "Team Branching Strategy and Pull Request Reviews",
+        "description": "As the team's operations specialist I set up the repository and a branch naming convention (feature, fix, ops, docs), kept main protected by convention, and reviewed and merged the team's pull requests once a teammate approved them and the build passed.",
+        "repositoryUrl": "https://github.com/hossain8078/COMP268Final#branching-convention",
+        "type": "Version control",
+        "course": "COMP 268",
+        "term": "Fall 2026",
+        "highlight": "9 reviewed pull requests · no direct commits to main",
+        "tags": [
+          "Git",
+          "Code review",
+          "Scrum team"
+        ],
+        "priority": 2
+      },
+      {
+        "title": "PMPORT.ca: Git Workflow and Continuous Deployment",
+        "description": "I build and run pmport.ca with a branch-per-change workflow: over 60 pull requests merged since September 2026 (feature, fix and SEO branches). Each pull request gets its own Vercel preview, and merging to main deploys to production automatically, with a build step that generates static SEO pages and the sitemap.",
+        "repositoryUrl": "https://pmport.ca",
+        "type": "Continuous deployment",
+        "term": "2026",
+        "highlight": "300+ commits · preview per PR · auto-deploy from main",
+        "tags": [
+          "Angular",
+          "Vercel",
+          "Git"
+        ],
+        "priority": 3
+      },
+      {
+        "title": "Infrastructure as Code with AWS SAM",
+        "description": "Deployed the serverless image pipeline from one SAM template (S3, Lambda, Step Functions, API Gateway), with pytest unit tests and end-to-end test scripts for Bash and PowerShell.",
+        "repositoryUrl": "https://github.com/hossain8078/serverless-image-processing-pipeline/blob/main/template.yaml",
+        "type": "Infrastructure as code",
+        "course": "Cloud Computing",
+        "term": "Fall 2026",
+        "tags": [
+          "AWS SAM",
+          "pytest",
+          "CloudFormation"
+        ],
         "priority": 4
       }
     ]
   },
   {
     "id": "it-systems-development",
-    "number": "02",
+    "number": "03",
     "category": "IT & Systems Development",
     "description": "Designing and developing practical applications, APIs and connected systems using layered, maintainable approaches.",
     "tools": [
@@ -65,7 +173,7 @@
     ],
     "image": "it-systems-development.webp",
     "imageAlt": "Information technology and systems development project work",
-    "priority": 2,
+    "priority": 3,
     "workItems": [
       {
         "title": "WWI Customer Order Portal API",
@@ -136,11 +244,70 @@
         "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development/tree/main/ProgrammingWithJava/3.JavaAdvance/FinalProject/FinalProject/src/finalproject",
         "priority": 6
       }
+    ],
+    "views": [
+      "course"
+    ]
+  },
+  {
+    "id": "business-analysis-data-analytics",
+    "number": "04",
+    "category": "Data Analytics & Business Intelligence",
+    "description": "Turning operational data into useful insights, predictive models and decision-ready reporting.",
+    "tools": [
+      "Power BI",
+      "SQL",
+      "SSIS",
+      "Python",
+      "Machine learning"
+    ],
+    "image": "power-bi-project-presentation.webp",
+    "imageAlt": "Alamgir presenting a project progress dashboard to his team",
+    "priority": 4,
+    "workItems": [
+      {
+        "title": "Telecom Customer Churn Prediction",
+        "description": "Capstone comparing Logistic Regression, Random Forest and a Keras neural network on 7,043 telecom customers, ending with a cost-based retention recommendation.",
+        "repositoryUrl": "https://github.com/hossain8078/Machine-Learning-and-Deep-Learning",
+        "type": "Capstone",
+        "course": "ANLT 202 · Machine Learning & Deep Learning",
+        "term": "Fall 2026",
+        "highlight": "ROC-AUC 0.84 · top churn drivers identified",
+        "tags": [
+          "Python",
+          "scikit-learn",
+          "Keras",
+          "Colab"
+        ],
+        "featured": true,
+        "priority": 1
+      },
+      {
+        "title": "Executive Power BI Dashboard",
+        "description": "Dashboard and business-intelligence portfolio work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/Final%20Project_SSIS_SQL_PowerBI_Final",
+        "priority": 2
+      },
+      {
+        "title": "Wine Classification Model",
+        "description": "Applied machine-learning classification work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/blob/main/MachineLearning%26DeepLearning/Wine_Classification_EDA%20and%20RegressionModel.ipynb",
+        "priority": 3
+      },
+      {
+        "title": "Data Modelling and Cleaning",
+        "description": "Data preparation, modelling and analysis work.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/DataScienceBasicsProject",
+        "priority": 4
+      }
+    ],
+    "views": [
+      "course"
     ]
   },
   {
     "id": "project-program-change-leadership",
-    "number": "03",
+    "number": "05",
     "category": "Project, Program & Change Leadership",
     "description": "Aligning stakeholders, resources, risks and reporting so complex initiatives move from planning to measurable results.",
     "tools": [
@@ -152,8 +319,20 @@
     ],
     "image": "pm_pg_leadership.webp",
     "imageAlt": "Project, program and change leadership in a collaborative setting",
-    "priority": 3,
+    "priority": 5,
     "workItems": [
+      {
+        "title": "Printable Project Artifact Templates",
+        "description": "One-page predictive and agile templates I created for PMPORT, from project charter, WBS and risk register to sprint planning, burndown and retrospective, with worked examples.",
+        "repositoryUrl": "https://pmport.ca/pm-templates",
+        "type": "Templates",
+        "tags": [
+          "Predictive",
+          "Agile",
+          "PDF"
+        ],
+        "priority": 1
+      },
       {
         "title": "Agile Artifact Templates",
         "description": "Ready-to-use Excel templates for agile project managers in nine categories, from product requirements and planning to Scrum, Kanban, XP and scaled-agile artifacts, with a master index.",
@@ -164,42 +343,46 @@
           "Kanban",
           "Excel"
         ],
-        "priority": 1
+        "priority": 2
       },
       {
         "title": "Reporting Process Redesign",
         "description": "Reporting and operational-process improvement work.",
         "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
-        "priority": 2
+        "priority": 3
       },
       {
         "title": "Multi-Partner Program Delivery",
         "description": "Program delivery and governance experience.",
         "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
-        "priority": 3
+        "priority": 4
       },
       {
         "title": "Stakeholder and Vendor Coordination",
         "description": "Stakeholder, vendor and delivery coordination work.",
         "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
-        "priority": 4
+        "priority": 5
       }
+    ],
+    "views": [
+      "professional"
     ]
   },
   {
     "id": "academic-projects-applied-learning",
-    "number": "04",
+    "number": "06",
     "category": "Academic Projects & Applied Learning",
     "description": "Applying Business Information Systems concepts through practical assignments that connect analysis, technology and business value.",
     "tools": [
       "BIS",
-      "Systems analysis",
+      "Java",
+      "Python",
       "Research",
       "Teamwork"
     ],
     "image": "aca_pro_al.webp",
     "imageAlt": "Md Alamgir Hossain representing academic projects and applied learning",
-    "priority": 4,
+    "priority": 6,
     "workItems": [
       {
         "title": "Machine Learning Labs 1–7",
@@ -247,17 +430,14 @@
         "priority": 4
       },
       {
-        "title": "Systems Analysis and Requirements Exercises",
-        "description": "Systems analysis and requirements-management work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
-        "priority": 5
-      },
-      {
         "title": "Technical Labs and Team Projects",
         "description": "Development, data, cloud and team projects.",
         "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
-        "priority": 6
+        "priority": 5
       }
+    ],
+    "views": [
+      "course"
     ]
   }
 ]

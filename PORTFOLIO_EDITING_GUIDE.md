@@ -1,6 +1,23 @@
 # Portfolio editing guide
 
-The original four portfolio names, descriptions, pictures and tools are stored in `public/data/portfolio.json`.
+The portfolio areas (names, descriptions, pictures, tools and work items) are stored in `public/data/portfolio.json`. There are six areas, in this order:
+
+1. Systems Analysis & Requirements Management
+2. Version Control & CI/CD
+3. IT & Systems Development
+4. Data Analytics & Business Intelligence
+5. Project, Program & Change Leadership
+6. Academic Projects & Applied Learning
+
+## Which pages show an area
+
+`/portfolio` shows every area. The **Course work** and **Professional work** pages show only the areas whose `views` list names them:
+
+```json
+"views": ["course", "professional"]
+```
+
+Leave `views` out (or empty) to show an area on `/portfolio` only. The home page carousel has one slide per area in `public/data/home-slides.json` (ids starting `portfolio-`); update it when you rename or add an area.
 
 ## Change a picture
 

@@ -167,15 +167,15 @@
  "portfolio": {
   "label": "Portfolio",
   "title": "Portfolio | Md Alamgir Hossain | PMPORT",
-  "description": "Selected projects spanning business analysis, technology, project leadership and applied learning."
+  "description": "Selected projects in systems analysis and requirements, version control and CI/CD, software development, data analytics and project leadership."
  },
  "portfolio/course-work": {
   "title": "Course Work | Md Alamgir Hossain | PMPORT",
-  "description": "Academic projects in data analysis, systems development and business information systems."
+  "description": "Academic projects in requirements, CI/CD pipelines, systems development, data analytics and business information systems."
  },
  "portfolio/professional-work": {
   "title": "Professional Work | Md Alamgir Hossain | PMPORT",
-  "description": "Professional project, program and change-leadership work."
+  "description": "Professional work in project, program and change leadership, requirements management and continuous delivery."
  },
  "education": {
   "title": "Education | Md Alamgir Hossain | PMPORT",

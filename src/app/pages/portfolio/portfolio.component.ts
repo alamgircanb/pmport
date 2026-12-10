@@ -17,7 +17,7 @@ interface FeaturedWork{work:WorkItem;area:PortfolioArea}
       <header class="page-header">
         <p class="eyebrow">Portfolio</p>
         <h1>{{heading}}</h1>
-        <p class="lead">Explore projects spanning business analysis, technology, project leadership and applied learning.</p>
+        <p class="lead">Explore projects spanning systems analysis and requirements, version control and CI/CD, software development, data analytics, project leadership and applied learning.</p>
         <div class="actions">
           <a class="button secondary" href="https://github.com/hossain8078" target="_blank" rel="noreferrer">hossain8078 GitHub ↗</a>
           <a class="button secondary" href="https://github.com/alamgircanb" target="_blank" rel="noreferrer">alamgircanb GitHub ↗</a>
@@ -149,7 +149,7 @@ export class PortfolioComponent{
 
   // Portfolio content lives in public/data/portfolio.json so new work can be
   // added without changing this component. Lower priority numbers appear first.
-  readonly areas$=combineLatest([this.content.load<PortfolioArea[]>('portfolio.json'),inject(ActivatedRoute).data]).pipe(map(([areas,data])=>areas.filter(a=>data['area']==='course'?a.id!=='project-program-change-leadership':data['area']==='professional'?a.id==='project-program-change-leadership':true).sort((a,b)=>a.priority-b.priority)));
+  readonly areas$=combineLatest([this.content.load<PortfolioArea[]>('portfolio.json'),inject(ActivatedRoute).data]).pipe(map(([areas,data])=>areas.filter(a=>!data['area']||(a.views??[]).includes(data['area'])).sort((a,b)=>a.priority-b.priority)));
 
   sorted<T extends {priority:number}>(items:T[]):T[]{
     return [...items].sort((a,b)=>a.priority-b.priority);
