@@ -173,21 +173,21 @@ import {PMP_GUIDE_STYLES} from './pmp-guide-styles';
       <h3>What score do I need to pass?</h3>
       <p>PMI does not publish a passing score. Results show pass or fail, with a rating for each domain. Consistently scoring 70% or more on realistic mock exams is a good sign you are ready.</p>
       <h3>Can I prepare for the PMP for free?</h3>
-      <p>You can do most of your preparation for free: the ECO, practice exams, videos and articles. You still need 35 hours of qualifying training and the exam fee. See <a routerLink="/resources/best-free-pmp-practice-exams">the best free PMP practice exams</a>.</p>
+      <p>You can do most of your preparation for free: the ECO, practice exams, videos and articles. You still need 35 hours of qualifying training and the exam fee. See <a routerLink="/resources/best-free-pmp-practice-exams">free PMP practice exams and study tools</a>.</p>
     </section>
 
     <section class="card">
       <h2>Start practising now</h2>
       <p>The fastest way to know where you stand is to answer real exam-style questions today.</p>
-      <div class="cta"><a class="button primary" routerLink="/pm-faciliter/pmp-exam-simulator">Open the free PMP exam simulator</a><a class="button secondary" routerLink="/resources/best-free-pmp-practice-exams">Compare free practice exams</a><a class="button secondary" routerLink="/pm-faciliter">PMP preparation hub</a></div>
+      <div class="cta"><a class="button primary" routerLink="/pm-faciliter/pmp-exam-simulator">Open the free PMP exam simulator</a><a class="button secondary" routerLink="/resources/best-free-pmp-practice-exams">Free practice exams and tools</a><a class="button secondary" routerLink="/pm-faciliter">PMP preparation hub</a></div>
     </section>
 
     <section id="sources" class="sources">
       <h2>Sources</h2>
       <ol>
         <li><a href="https://www.pmi.org/certifications/project-management-pmp" target="_blank" rel="noopener">PMI: Project Management Professional (PMP)® certification</a>. Eligibility, training and exam length.</li>
-        <li><a href="https://prepsolution.com/blog/pmp-exam-changes-2026" target="_blank" rel="noopener">PrepSolution: PMP exam changes 2026, what changed on July 9</a>. Domains, tasks and question types.</li>
-        <li><a href="https://www.velociteach.com/resources/pmp-exam-change/" target="_blank" rel="noopener">Velociteach: PMI PMP exam change announcements</a>. Scored questions, time and the predictive vs agile split.</li>
+        <li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener">PMI: What's new in the updated PMP® exam</a>. The July 2026 change and the new domain weights.</li>
+        <li><a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pmp/pmp-examination-content-outline.pdf" target="_blank" rel="noopener">PMI: PMP® Examination Content Outline</a>. Domains, tasks and the exam's approach to predictive, agile and hybrid work.</li>
       </ol>
       <p class="note">PMP®, CAPM®, PMBOK® and PMI® are registered marks of Project Management Institute, Inc. PMPORT is not affiliated with PMI. Exam details were checked in October 2026. Always confirm current rules with PMI.</p>
     </section>

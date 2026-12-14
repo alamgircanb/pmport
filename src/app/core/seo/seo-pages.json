@@ -353,11 +353,12 @@
  },
  "resources/best-free-pmp-practice-exams": {
   "label": "Free PMP Practice Exams",
-  "title": "Best Free PMP Practice Exams (2026) | PMPORT",
-  "description": "Honest comparison of free PMP practice exams and simulators in 2026: question counts, sign-up, explanations and how to use them to pass.",
+  "title": "Free PMP Practice Exams and Study Tools (2026) | PMPORT",
+  "description": "Seven free PMP practice resources: 900-question exam simulator, daily questions, a guided exam journey, project maths, mindsets and a glossary.",
   "image": "og/free-pmp-practice-exams.jpg",
   "type": "article",
   "published": "2026-10-14",
+  "updated": "2026-12-14",
   "hero": "free-pmp-practice-exams.webp"
  },
  "pm-calculators": {
