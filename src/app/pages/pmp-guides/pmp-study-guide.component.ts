@@ -167,7 +167,7 @@ import {PMP_GUIDE_STYLES} from './pmp-guide-styles';
       <h3>How long does it take to study for the PMP?</h3>
       <p>Most working professionals need 8 to 12 weeks of steady study, about 80 to 120 hours in total. Your experience matters: someone who already works in agile and predictive projects usually needs less time.</p>
       <h3>How many practice questions should I do?</h3>
-      <p>Aim for at least 800 to 1,000 questions, including three to five full timed mock exams. Five full PMPORT exams give you 900 questions for free.</p>
+      <p>Aim for at least 800 to 1,000 questions, including three to five full timed mock exams. Seven full PMPORT exams give you 1,260 questions for free.</p>
       <h3>Is the PMBOK Guide enough to pass?</h3>
       <p>No. The exam is based on the Exam Content Outline, which draws on several references, and around 60% of it covers agile and hybrid approaches. Combine a 35-hour course, practice questions and the mindset.</p>
       <h3>What score do I need to pass?</h3>

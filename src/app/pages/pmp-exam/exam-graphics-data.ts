@@ -96,5 +96,29 @@ export const GRAPHICS:Record<string,GraphicSpec>={
   'network-5':{kind:'network',label:'Network diagram (durations in days)',nodes:[
     {id:'Start',d:0,x:10,y:118},{id:'A',d:2,x:110,y:118},{id:'B',d:4,x:225,y:40},{id:'C',d:3,x:225,y:196},
     {id:'D',d:5,x:345,y:40},{id:'E',d:4,x:345,y:196},{id:'F',d:3,x:465,y:118},{id:'End',d:0,x:568,y:118}],
-    edges:[['Start','A'],['A','B'],['A','C'],['B','D'],['C','E'],['D','F'],['E','F'],['F','End']]}
+    edges:[['Start','A'],['A','B'],['A','C'],['B','D'],['C','E'],['D','F'],['E','F'],['F','End']]},
+  // ---------------- Exam 6 ----------------
+  'grid-6':{kind:'grid',label:'Power–interest grid',items:[{label:'Board of directors',x:LEFT,y:TOP},{label:'Branch managers',x:RIGHT,y:TOP},{label:'Members',x:RIGHT,y:BOTTOM},{label:'Records archive team',x:LEFT,y:BOTTOM}]},
+  'burnup-6':{kind:'burnup',label:'Fare-app release burnup (story points)',sprints:10,scope:[240,240,240,240,280,280,280,280,280,280,280],done:[0,22,46,70,92,114,136]},
+  'network-6':{kind:'network',label:'Network diagram (durations in weeks)',nodes:[
+    {id:'Start',d:0,x:10,y:118},{id:'A',d:3,x:110,y:118},{id:'B',d:5,x:225,y:40},{id:'C',d:2,x:225,y:196},
+    {id:'D',d:4,x:345,y:40},{id:'E',d:6,x:345,y:196},{id:'F',d:2,x:465,y:118},{id:'End',d:0,x:568,y:118}],
+    edges:[['Start','A'],['A','B'],['A','C'],['B','D'],['C','E'],['D','F'],['E','F'],['F','End']]},
+  'ev-6':{kind:'ev',label:'Earned value at the end of month 5 ($000)',months:10,status:5,bac:800,
+    pv:[0,60,150,260,380,480,580,670,740,780,800],ev:[0,55,130,220,320,400],ac:[0,60,150,250,360,460]},
+  'risk-6':{kind:'risk',label:'Probability and impact matrix',risks:[{id:'R1',p:2,i:5},{id:'R2',p:5,i:2},{id:'R3',p:4,i:4},{id:'R4',p:3,i:3},{id:'R5',p:1,i:3},{id:'R6',p:4,i:5}]},
+  'control-6':{kind:'control',label:'Daily average call-centre wait time',unit:'seconds',mean:50,ucl:56,lcl:44,values:[48,51,49,47,50,52,49,51,52,53,51,54,52,53]},
+  'pareto-6':{kind:'pareto',label:'Errors in loan applications, by cause',bars:[{label:'Incorrect address',v:46},{label:'Missing signature',v:28},{label:'Duplicate record',v:12},{label:'Wrong date',v:8},{label:'Other',v:6}]},
+  // ---------------- Exam 7 ----------------
+  'ev-7':{kind:'ev',label:'Earned value at the end of month 8 ($000)',months:12,status:8,bac:2400,
+    pv:[0,100,250,450,700,950,1200,1450,1700,1950,2150,2300,2400],ev:[0,100,240,420,640,880,1100,1320,1530],ac:[0,110,260,460,700,960,1210,1460,1700]},
+  'cfd-7':{kind:'cfd',label:'Telehealth team cumulative flow (work items)',bands:[
+    {name:'Done',v:[0,2,4,5,6,7,8,8,9,10]},{name:'Testing',v:[3,3,3,3,3,3,3,3,3,3]},
+    {name:'In progress',v:[4,6,8,10,12,14,16,18,20,22]},{name:'Backlog',v:[30,30,29,29,28,28,27,27,26,26]}]},
+  'risk-7':{kind:'risk',label:'Probability and impact matrix',risks:[{id:'R1',p:3,i:2},{id:'R2',p:2,i:4},{id:'R3',p:5,i:4},{id:'R4',p:4,i:3},{id:'R5',p:1,i:5},{id:'R6',p:3,i:5}]},
+  'resource-7':{kind:'resource',label:'Business analysts required by week (5 available)',unit:'Analysts',limit:5,values:[3,4,5,7,6,4,3,2]},
+  'tornado-7':{kind:'tornado',label:'Sensitivity of project NPV to key variables ($000)',base:800,unit:'$000',bars:[
+    {label:'Customer adoption rate',low:-450,high:380},{label:'Implementation cost',low:-200,high:150},{label:'Energy price',low:-150,high:160},{label:'Maintenance cost',low:-60,high:50}]},
+  'burndown-7':{kind:'burndown',label:'Sprint burndown (story points remaining)',days:10,total:40,actual:[40,37,33,30,27,24,21]},
+  'grid-7':{kind:'grid',label:'Power–interest grid',items:[{label:'City council',x:LEFT,y:TOP},{label:'Transit authority',x:RIGHT,y:TOP},{label:'Residents’ association',x:RIGHT,y:BOTTOM},{label:'Tourism office',x:LEFT,y:BOTTOM}]},
 };

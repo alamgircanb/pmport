@@ -8,7 +8,7 @@
     "level": "Experienced project managers",
     "eyebrow": "Exam Faciliter · PMP exam preparation",
     "title": "PMP Exam Preparation",
-    "lead": "Everything you need to prepare for the PMP exam in one place: what the exam covers, a study approach that works, five free full-length simulators with 900 original questions, and the guides to go with them.",
+    "lead": "Everything you need to prepare for the PMP exam in one place: what the exam covers, a study approach that works, seven free full-length simulators with 1,260 original questions, and the guides to go with them.",
     "hero": "pmp-exam-simulator.webp",
     "heroAlt": "Candidate taking a computer-based exam with project charts floating around the workstation",
     "simulator": "/pm-faciliter/pmp-exam-simulator",
@@ -17,7 +17,7 @@
       {"big": "180", "text": "questions on the exam"},
       {"big": "240", "text": "minutes, with two optional breaks"},
       {"big": "3", "text": "domains: People, Process and Business Environment"},
-      {"big": "900", "text": "free practice questions in five full PMPORT mocks"}
+      {"big": "1,260", "text": "free practice questions in seven full PMPORT mocks"}
     ],
     "outline": [
       {"name": "People", "weight": "33%", "items": "Leading teams, managing conflict, engaging and aligning stakeholders, communication and knowledge transfer."},

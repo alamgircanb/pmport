@@ -7,7 +7,9 @@ import {EXAM2} from './exam2';
 import {EXAM3} from './exam3';
 import {EXAM4} from './exam4';
 import {EXAM5} from './exam5';
+import {EXAM6} from './exam6';
+import {EXAM7} from './exam7';
 
 export const EXAM1:ExamSet={id:1,title:'Exam Simulator 1',subtitle:'Case studies: Utility billing · mobile banking · health-centre construction',cases:E1_C,caseQuestions:E1_CQ,questions:[...E1_P,...E1_R,...E1_B]};
 
-export const EXAMS:ExamSet[]=[EXAM1,EXAM2,EXAM3,EXAM4,EXAM5];
+export const EXAMS:ExamSet[]=[EXAM1,EXAM2,EXAM3,EXAM4,EXAM5,EXAM6,EXAM7];

@@ -4,7 +4,7 @@ import {trackEvent} from '../analytics';
 
 interface Step{label:string;text:string;path:string}
 
-const PMP:Step={label:'Take a free PMP mock exam',text:'900 original questions, timed, with an explanation for every answer.',path:'/pm-faciliter/pmp-exam-simulator'};
+const PMP:Step={label:'Take a free PMP mock exam',text:'1,260 original questions, timed, with an explanation for every answer.',path:'/pm-faciliter/pmp-exam-simulator'};
 const DAILY:Step={label:'Do 5 questions a day',text:'A short daily set that keeps your streak going.',path:'/daily-practice'};
 const PLAYGROUND:Step={label:'Run a project simulation',text:'Change a setting and watch the schedule, cost and morale respond.',path:'/pm-playground'};
 const JOURNEYS:Step={label:'Follow a learning journey',text:'Step-by-step paths that tick themselves off as you go.',path:'/journeys'};
