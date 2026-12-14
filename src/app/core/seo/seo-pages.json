@@ -1,7 +1,7 @@
 {
  "": {
   "title": "PMPORT | Free PMP Exam Prep & Project Management Hub",
-  "description": "Free PMP exam prep with 900 practice questions, project management tools and templates, business analysis and data analytics guides, and 200 learning links.",
+  "description": "Free PMP exam prep with 1,260 practice questions, project management tools and templates, business analysis and data analytics guides, and 200 learning links.",
   "hero": "pm_pg_leadership.webp"
  },
  "about-pmport": {
@@ -115,8 +115,8 @@
   "description": "Free exam prep for PMP, CAPM, PMI-RMP risk management, ECBA, CBAP, ITIL 5 Foundation and CCMP change management: overviews, study plans and full-length mock exams."
  },
  "pm-faciliter/pmp-exam-simulator": {
-  "title": "Free PMP Exam Simulator: 900 Practice Questions | PMPORT",
-  "description": "Five free full-length PMP practice exams with 900 original questions, case studies, timed sections and domain results, aligned to the PMBOK Guide 8th Edition.",
+  "title": "Free PMP Exam Simulator: 1,260 Practice Questions | PMPORT",
+  "description": "Seven free full-length PMP practice exams with 1,260 original questions, case studies, timed sections and domain results, aligned to the PMBOK Guide 8th Edition.",
   "image": "og/exam.jpg",
   "hero": "pmp-exam-simulator.webp"
  },
@@ -193,7 +193,7 @@
  "pm-faciliter/pmp": {
   "label": "PMP",
   "title": "PMP Exam Prep: Outline, Study Plan & Free Mock Exams | PMPORT",
-  "description": "Free PMP exam preparation: what the July 2026 exam covers, an 8-week study plan and five full-length PMP mock exams with 900 original questions.",
+  "description": "Free PMP exam preparation: what the July 2026 exam covers, an 8-week study plan and seven full-length PMP mock exams with 1,260 original questions.",
   "hero": "pmp-exam-simulator.webp",
   "image": "og/exam.jpg"
  },
@@ -353,11 +353,12 @@
  },
  "resources/best-free-pmp-practice-exams": {
   "label": "Free PMP Practice Exams",
-  "title": "Best Free PMP Practice Exams (2026) | PMPORT",
-  "description": "Honest comparison of free PMP practice exams and simulators in 2026: question counts, sign-up, explanations and how to use them to pass.",
+  "title": "Free PMP Practice Exams and Study Tools (2026) | PMPORT",
+  "description": "Free PMP practice on PMPORT: a 1,260-question exam simulator, daily questions, a guided exam journey, project maths and mindsets.",
   "image": "og/free-pmp-practice-exams.jpg",
   "type": "article",
   "published": "2026-10-14",
+  "updated": "2026-12-14",
   "hero": "free-pmp-practice-exams.webp"
  },
  "pm-calculators": {

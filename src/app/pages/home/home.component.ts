@@ -20,7 +20,7 @@ export class HomeComponent implements OnInit,OnDestroy{
  private content=inject(ContentService);thumbnailUnavailable=new Set<string>();slides:Slide[]=(slideData as Slide[]).filter(s=>s.published);index=0;paused=false;hover=false;focus=false;reduced=false;touchX=0;timer?:ReturnType<typeof setInterval>;
  // Quick-start links under the banner: the most-used practice tools, one click from the home page.
  readonly quick=[
-  {icon:'🎯',title:'Take a free PMP mock exam',text:'900 questions · timed · explained',path:'/pm-faciliter/pmp-exam-simulator'},
+  {icon:'🎯',title:'Take a free PMP mock exam',text:'1,260 questions · timed · explained',path:'/pm-faciliter/pmp-exam-simulator'},
   {icon:'⚡',title:'5-minute daily practice',text:'5 new exam questions every day',path:'/daily-practice'},
   {icon:'🗄️',title:'Practise SQL & Excel',text:'Real queries, checked instantly',path:'/pm-datalab'},
   {icon:'🕹️',title:'Run a project simulation',text:'See your decisions play out',path:'/pm-playground'},
