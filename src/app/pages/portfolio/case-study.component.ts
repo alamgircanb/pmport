@@ -37,6 +37,20 @@ import {ContentService} from '../../core/services/content.service';
                 <h3>Skills and tools</h3><ul class="tag-list">@for(t of f.work.tags ?? [];track t){<li class="tag">{{t}}</li>}</ul>
               </aside>
             </div>
+            @if(c.gallery?.length){
+              <section class="gallery" aria-labelledby="deliverables">
+                <h2 id="deliverables">Deliverables I produced</h2>
+                <p>Select a diagram to open it full size.</p>
+                <div class="grid">
+                  @for(g of c.gallery;track g.image){
+                    <figure>
+                      <a [href]="g.image" target="_blank" rel="noopener" [attr.aria-label]="'Open full size: '+g.title"><img [src]="g.image" [alt]="g.imageAlt" [attr.width]="g.width" [attr.height]="g.height" loading="lazy"></a>
+                      <figcaption><h3>{{g.title}}</h3><p>{{g.text}}</p></figcaption>
+                    </figure>
+                  }
+                </div>
+              </section>
+            }
             <nav class="pager" aria-label="More case studies">
               <a routerLink="/portfolio">← All work</a>
               @if(v.next;as n){<a [routerLink]="['/portfolio',n.work.slug]">Next: {{n.work.title}} →</a>}
@@ -59,9 +73,16 @@ import {ContentService} from '../../core/services/content.service';
     .body div>ul{padding-left:1.2rem}.body div>ul li{margin-bottom:.5rem}
     .body .note{color:var(--muted);font-size:.9rem}
     aside h3{margin:0 0 .5rem;font-size:1.05rem}aside .tag-list{margin:0}
+    .gallery{margin-top:1rem;padding-top:2rem;border-top:1px solid var(--line)}
+    .gallery h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:0 0 .4rem}.gallery p{color:#c3d3e3;line-height:1.6;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem;margin:1.5rem 0 2.5rem}
+    .grid figure{margin:0}.grid figure:first-child{grid-column:1/-1}
+    .grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}.grid a:hover,.grid a:focus-visible{border-color:var(--accent)}
+    .grid img{display:block;width:100%;height:340px;object-fit:contain}.grid figure:first-child img{height:auto}
+    .grid h3{font-size:1.1rem;margin:.9rem 0 .3rem}
     .pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
     .pager a{color:var(--accent);font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.pager a:hover{text-decoration:underline}
-    @media(max-width:820px){.body{grid-template-columns:1fr;gap:1rem}aside{order:-1}}
+    @media(max-width:820px){.body{grid-template-columns:1fr;gap:1rem}aside{order:-1}.grid{grid-template-columns:1fr}.grid img{height:auto}}
   `]
 })
 export class CaseStudyComponent{

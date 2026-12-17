@@ -140,9 +140,71 @@
             {
               "label": "Project files on GitHub",
               "url": "https://github.com/hossain8078/BusinessAnalysis_and_RequirementManagement/tree/main/FinalProject"
+            },
+            {
+              "label": "Access database",
+              "url": "https://github.com/hossain8078/BusinessAnalysis_and_RequirementManagement/blob/main/FinalProject/SupportingDoc/D14_AW_Database_Md_Alamgir_Hossain.accdb"
             }
           ],
-          "note": "Academic case study. The company is fictional and the financial figures are projections from the case."
+          "note": "Academic case study. The company is fictional and the financial figures are projections from the case.",
+          "gallery": [
+            {
+              "title": "Entity relationship diagram",
+              "text": "Ten entities in crow’s-foot notation. APPOINTMENT_PART resolves the many-to-many link between appointments and parts.",
+              "image": "work/service-management-system-design/entity-relationship-diagram.webp",
+              "imageAlt": "ERD linking customers, appliances, service plans, appointments, technicians, parts and invoices",
+              "width": 2400,
+              "height": 982
+            },
+            {
+              "title": "Database design",
+              "text": "The same ten entities as tables, with data types, field sizes, primary keys and foreign keys.",
+              "image": "work/service-management-system-design/database-design.webp",
+              "imageAlt": "Ten database tables with their fields, data types and key relationships",
+              "width": 2083,
+              "height": 1442
+            },
+            {
+              "title": "Normalization to 3NF",
+              "text": "One unnormalized service record taken through first, second and third normal form. Each field keeps its colour, so it can be followed to its final table.",
+              "image": "work/service-management-system-design/normalization-to-3nf.webp",
+              "imageAlt": "Four stages from an unnormalized record to ten tables in third normal form",
+              "width": 2400,
+              "height": 1672
+            },
+            {
+              "title": "Context diagram",
+              "text": "The whole system as one process, with the six external entities it exchanges data with.",
+              "image": "work/service-management-system-design/context-diagram.webp",
+              "imageAlt": "Context diagram with customer, appointment setter, technician, parts department, cashier system and management",
+              "width": 1369,
+              "height": 1681
+            },
+            {
+              "title": "Data flow diagram 0",
+              "text": "Seven processes and five data stores, balanced with the context diagram.",
+              "image": "work/service-management-system-design/data-flow-diagram-0.webp",
+              "imageAlt": "Level-0 data flow diagram from making an appointment to producing management reports",
+              "width": 2158,
+              "height": 2221
+            },
+            {
+              "title": "Physical model of the new system",
+              "text": "How each process would be built: web screens, a technician app, reminders, a parts export and the cashier interface.",
+              "image": "work/service-management-system-design/physical-model-new-system.webp",
+              "imageAlt": "Physical model connecting users to screens, interfaces and the SQL database",
+              "width": 1848,
+              "height": 1396
+            },
+            {
+              "title": "Hardware and network",
+              "text": "Servers, backup, store devices, technician tablets and the links to existing systems.",
+              "image": "work/service-management-system-design/hardware-and-network.webp",
+              "imageAlt": "Hardware and network layout across the server room, store, field and off-site backup",
+              "width": 1717,
+              "height": 1152
+            }
+          ]
         },
         "priority": 1
       },

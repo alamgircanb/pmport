@@ -1,7 +1,9 @@
 // type/course/term/highlight/tags are optional so older entries still work.
 // featured:true shows the item as a case study card at the top of the Portfolio page, in featuredOrder.
 // An item with a slug and a caseStudy gets its own page at /portfolio/<slug>.
-export interface CaseStudy{role:string;problem:string;did:string[];result:string[];links:{label:string;url:string}[];note?:string}
+// gallery is optional: diagrams or other deliverables shown under the case study text.
+export interface Deliverable{title:string;text:string;image:string;imageAlt:string;width:number;height:number}
+export interface CaseStudy{role:string;problem:string;did:string[];result:string[];links:{label:string;url:string}[];note?:string;gallery?:Deliverable[]}
 export interface WorkItem{title:string;description?:string;repositoryUrl?:string;priority:number;type?:string;course?:string;term?:string;highlight?:string;tags?:string[];featured?:boolean;featuredOrder?:number;slug?:string;image?:string;imageAlt?:string;caseStudy?:CaseStudy}
 export interface PortfolioArea{id:string;number:string;category:string;description:string;tools:string[];workItems:WorkItem[];image:string;imageAlt:string;priority:number}
 export interface MediaVideo{id:string;title:string;description:string;youtubeVideoId:string;priority:number;published:boolean}

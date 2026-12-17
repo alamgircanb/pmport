@@ -57,7 +57,7 @@ To add one, copy an existing item that has a `caseStudy` block in `portfolio.jso
 - `slug`: the page address, lowercase words joined by hyphens
 - `featured` and `featuredOrder`: the lowest number appears first
 - `image` and `imageAlt`: a 1200 × 675 picture in `public/work/`
-- `caseStudy`: `role`, `problem`, `did`, `result`, `links` and an optional `note`
+- `caseStudy`: `role`, `problem`, `did`, `result`, `links`, an optional `note` and an optional `gallery` of diagrams (`title`, `text`, `image`, `imageAlt`, `width`, `height`)
 
 Then add a matching `portfolio/<slug>` entry to `src/app/core/seo/seo-pages.json`, with a 1200 × 630 sharing picture in `public/og/`. The build stops with a message if this entry is missing.
 

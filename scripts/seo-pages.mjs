@@ -300,7 +300,7 @@ for(const [p,h1,list] of [['portfolio','Selected work',areas],['portfolio/profes
 for(const w of areas.flatMap(a=>a.workItems).filter(w=>w.slug)){
   const c=w.caseStudy;const ul=x=>`<ul>${x.map(t=>`<li>${escText(t)}</li>`).join('')}</ul>`;
   if(!pages[`portfolio/${w.slug}`])throw new Error(`seo-pages: add portfolio/${w.slug} to seo-pages.json`);
-  customHtml[`portfolio/${w.slug}`]=`<p class="seo-eyebrow">Case study</p><h1>${escText(w.title)}</h1><p>${escText(w.description)}</p><h2>The problem</h2><p>${escText(c.problem)}</p><h2>My role</h2><p>${escText(c.role)}</p><h2>What was done</h2>${ul(c.did)}<h2>Result</h2>${ul(c.result)}${c.note?`<p>${escText(c.note)}</p>`:''}<ul>${c.links.map(l=>`<li><a href="${esc(l.url)}">${escText(l.label)}</a></li>`).join('')}</ul>`;
+  customHtml[`portfolio/${w.slug}`]=`<p class="seo-eyebrow">Case study</p><h1>${escText(w.title)}</h1><p>${escText(w.description)}</p><h2>The problem</h2><p>${escText(c.problem)}</p><h2>My role</h2><p>${escText(c.role)}</p><h2>What was done</h2>${ul(c.did)}<h2>Result</h2>${ul(c.result)}${c.gallery?`<h2>Deliverables</h2>${ul(c.gallery.map(g=>`${g.title}: ${g.text}`))}`:''}${c.note?`<p>${escText(c.note)}</p>`:''}<ul>${c.links.map(l=>`<li><a href="${esc(l.url)}">${escText(l.label)}</a></li>`).join('')}</ul>`;
 }
 
 // Main sections, linked (with a one-line summary) from every generated page so crawlers can find them.
