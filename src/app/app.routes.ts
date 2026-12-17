@@ -32,6 +32,7 @@ export const routes:Routes=[
   {path:'pm-tools/pert-cpm',canDeactivate:[unsaved],loadComponent:()=>import('./pages/pert/pert.component').then(m=>m.PertComponent)},
   {path:'portfolio/course-work',data:{area:'course'},loadComponent:()=>import('./pages/portfolio/portfolio.component').then(m=>m.PortfolioComponent)},
   {path:'portfolio/professional-work',data:{area:'professional'},loadComponent:()=>import('./pages/portfolio/portfolio.component').then(m=>m.PortfolioComponent)},
+  {path:'portfolio/:slug',loadComponent:()=>import('./pages/portfolio/case-study.component').then(m=>m.CaseStudyComponent)},
   {path:'about',loadComponent:()=>import('./pages/about/about.component').then(m=>m.AboutComponent)},
   {path:'education',loadComponent:()=>import('./pages/education/education.component').then(m=>m.EducationComponent)},
   {path:'portfolio',loadComponent:()=>import('./pages/portfolio/portfolio.component').then(m=>m.PortfolioComponent)},

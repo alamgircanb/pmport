@@ -11,6 +11,54 @@
     "published": true
   },
   {
+    "id": "portfolio-project-program-change-leadership",
+    "label": "Portfolio · Selected work",
+    "title": "Project, Program & Change Leadership",
+    "description": "Aligning stakeholders, resources, risks and reporting so complex initiatives move from planning to measurable results.",
+    "image": "pm_pg_leadership.webp",
+    "alt": "Project, program and change leadership in a collaborative setting",
+    "path": "/portfolio",
+    "action": "Explore portfolio",
+    "published": true,
+    "fragment": "project-program-change-leadership"
+  },
+  {
+    "id": "portfolio-business-analysis-data-analytics",
+    "label": "Portfolio · Selected work",
+    "title": "Business Analysis, Data Analytics & Intelligence",
+    "description": "Turning business needs and operational data into clear requirements, useful insights and decision-ready reporting.",
+    "image": "power-bi-project-presentation.webp",
+    "alt": "Alamgir presenting a project progress dashboard to his team",
+    "path": "/portfolio",
+    "action": "Explore portfolio",
+    "published": true,
+    "fragment": "business-analysis-data-analytics"
+  },
+  {
+    "id": "portfolio-it-systems-development",
+    "label": "Portfolio · Selected work",
+    "title": "IT & Systems Development",
+    "description": "Designing and developing practical applications, APIs and connected systems using layered, maintainable approaches.",
+    "image": "it-systems-development.webp",
+    "alt": "Information technology and systems development project work",
+    "path": "/portfolio",
+    "action": "Explore portfolio",
+    "published": true,
+    "fragment": "it-systems-development"
+  },
+  {
+    "id": "portfolio-academic-projects-applied-learning",
+    "label": "Portfolio · Selected work",
+    "title": "Academic Projects & Applied Learning",
+    "description": "Applying Business Information Systems concepts through practical assignments that connect analysis, technology and business value.",
+    "image": "aca_pro_al.webp",
+    "alt": "Md Alamgir Hossain representing academic projects and applied learning",
+    "path": "/portfolio",
+    "action": "Explore portfolio",
+    "published": true,
+    "fragment": "academic-projects-applied-learning"
+  },
+  {
     "id": "learning-journeys",
     "label": "Learn by doing · step by step",
     "title": "Learning Journeys: Learn It, Try It, Prove It, Use It",
@@ -217,50 +265,6 @@
     "alt": "Technology and systems development",
     "path": "/media",
     "action": "Watch videos",
-    "published": true
-  },
-  {
-    "id": "portfolio-business-analysis-data-analytics",
-    "label": "Portfolio · Selected work",
-    "title": "Business Analysis, Data Analytics & Intelligence",
-    "description": "Turning business needs and operational data into clear requirements, useful insights and decision-ready reporting.",
-    "image": "power-bi-project-presentation.webp",
-    "alt": "Alamgir presenting a project progress dashboard to his team",
-    "path": "/portfolio",
-    "action": "Explore portfolio",
-    "published": true
-  },
-  {
-    "id": "portfolio-it-systems-development",
-    "label": "Portfolio · Selected work",
-    "title": "IT & Systems Development",
-    "description": "Designing and developing practical applications, APIs and connected systems using layered, maintainable approaches.",
-    "image": "it-systems-development.webp",
-    "alt": "Information technology and systems development project work",
-    "path": "/portfolio",
-    "action": "Explore portfolio",
-    "published": true
-  },
-  {
-    "id": "portfolio-project-program-change-leadership",
-    "label": "Portfolio · Selected work",
-    "title": "Project, Program & Change Leadership",
-    "description": "Aligning stakeholders, resources, risks and reporting so complex initiatives move from planning to measurable results.",
-    "image": "pm_pg_leadership.webp",
-    "alt": "Project, program and change leadership in a collaborative setting",
-    "path": "/portfolio/professional-work",
-    "action": "Explore portfolio",
-    "published": true
-  },
-  {
-    "id": "portfolio-academic-projects-applied-learning",
-    "label": "Portfolio · Selected work",
-    "title": "Academic Projects & Applied Learning",
-    "description": "Applying Business Information Systems concepts through practical assignments that connect analysis, technology and business value.",
-    "image": "aca_pro_al.webp",
-    "alt": "Md Alamgir Hossain representing academic projects and applied learning",
-    "path": "/portfolio/course-work",
-    "action": "Explore portfolio",
     "published": true
   },
   {
