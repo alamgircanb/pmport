@@ -167,7 +167,7 @@
  "portfolio": {
   "label": "Portfolio",
   "title": "Portfolio | Md Alamgir Hossain | PMPORT",
-  "description": "Selected projects spanning business analysis, technology, project leadership and applied learning."
+  "description": "Case studies and selected projects by Md Alamgir Hossain, PMP: business analysis, data analytics, systems development and project leadership."
  },
  "portfolio/course-work": {
   "title": "Course Work | Md Alamgir Hossain | PMPORT",
@@ -176,6 +176,42 @@
  "portfolio/professional-work": {
   "title": "Professional Work | Md Alamgir Hossain | PMPORT",
   "description": "Professional project, program and change-leadership work."
+ },
+ "portfolio/service-management-system-design": {
+  "label": "Service Management System Design",
+  "title": "Service Management System Design | Portfolio | PMPORT",
+  "description": "Analysis and design of a service information system for an appliance retailer: scope, schedule, risks, process models, database design and cost feasibility.",
+  "image": "og/work-service-management-system-design.jpg"
+ },
+ "portfolio/retail-sales-power-bi-dashboard": {
+  "label": "Retail Sales Data Warehouse & Power BI Dashboard",
+  "title": "Retail Sales Data Warehouse & Power BI Dashboard | Portfolio | PMPORT",
+  "description": "End-to-end reporting solution: raw CSV files cleaned in SSIS, loaded into a SQL Server star schema and presented in a two-page Power BI dashboard.",
+  "image": "og/work-retail-sales-power-bi-dashboard.jpg"
+ },
+ "portfolio/telecom-customer-churn-prediction": {
+  "label": "Telecom Customer Churn Prediction",
+  "title": "Telecom Customer Churn Prediction | Portfolio | PMPORT",
+  "description": "Capstone comparing Logistic Regression, Random Forest and a Keras neural network on 7,043 telecom customers, ending with a cost-based retention recommendation.",
+  "image": "og/work-telecom-customer-churn-prediction.jpg"
+ },
+ "portfolio/consultation-booking-system": {
+  "label": "Consultation Booking System",
+  "title": "Consultation Booking System | Portfolio | PMPORT",
+  "description": "Business analysis case study that goes from a system request through feasibility and requirements to a clickable prototype.",
+  "image": "og/work-consultation-booking-system.jpg"
+ },
+ "portfolio/serverless-image-processing-pipeline": {
+  "label": "Serverless Image Processing Pipeline",
+  "title": "Serverless Image Processing Pipeline | Portfolio | PMPORT",
+  "description": "AWS application that turns uploaded images into thumbnails: S3 triggers a Step Functions state machine that runs a Pillow Lambda, with logs in CloudWatch. Includes a demo video and user manual.",
+  "image": "og/work-serverless-image-processing-pipeline.jpg"
+ },
+ "portfolio/customer-order-portal-api": {
+  "label": "WWI Customer Order Portal API",
+  "title": "WWI Customer Order Portal API | Portfolio | PMPORT",
+  "description": "Team DevOps project: a layered .NET 9 Web API where customers search their orders and track delivery status. I owned the repository, build workflow and pull request reviews.",
+  "image": "og/work-customer-order-portal-api.jpg"
  },
  "education": {
   "title": "Education | Md Alamgir Hossain | PMPORT",

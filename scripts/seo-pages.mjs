@@ -290,8 +290,22 @@ customHtml['pm-glossary']+=labFaqHtml('pm-glossary',[
 function escText(v){return String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 
+// Portfolio: project lists and one page per case study, from public/data/portfolio.json.
+const areas=JSON.parse(readFileSync(join(root,'public/data/portfolio.json'),'utf8')).sort((a,b)=>a.priority-b.priority);
+const workLine=w=>`<li>${w.slug?`<a href="/portfolio/${w.slug}">${escText(w.title)}</a>`:w.repositoryUrl?`<a href="${esc(w.repositoryUrl)}">${escText(w.title)}</a>`:escText(w.title)}: ${escText(w.description)}</li>`;
+const areaHtml=list=>list.map(a=>`<h2>${escText(a.category)}</h2><p>${escText(a.description)}</p><ul>${a.workItems.map(workLine).join('')}</ul>`).join('');
+const isPro=a=>a.id==='project-program-change-leadership';
+for(const [p,h1,list] of [['portfolio','Selected work',areas],['portfolio/professional-work','Professional Work',areas.filter(isPro)],['portfolio/course-work','Course Work',areas.filter(a=>!isPro(a)).map(a=>({...a,workItems:a.workItems.filter(w=>!['Personal project','Templates'].includes(w.type))}))]])
+  customHtml[p]=`<p class="seo-eyebrow">Portfolio</p><h1>${h1}</h1><p>${escText(pages[p].description)}</p>${areaHtml(list)}`;
+for(const w of areas.flatMap(a=>a.workItems).filter(w=>w.slug)){
+  const c=w.caseStudy;const ul=x=>`<ul>${x.map(t=>`<li>${escText(t)}</li>`).join('')}</ul>`;
+  if(!pages[`portfolio/${w.slug}`])throw new Error(`seo-pages: add portfolio/${w.slug} to seo-pages.json`);
+  customHtml[`portfolio/${w.slug}`]=`<p class="seo-eyebrow">Case study</p><h1>${escText(w.title)}</h1><p>${escText(w.description)}</p><h2>The problem</h2><p>${escText(c.problem)}</p><h2>My role</h2><p>${escText(c.role)}</p><h2>What was done</h2>${ul(c.did)}<h2>Result</h2>${ul(c.result)}${c.note?`<p>${escText(c.note)}</p>`:''}<ul>${c.links.map(l=>`<li><a href="${esc(l.url)}">${escText(l.label)}</a></li>`).join('')}</ul>`;
+}
+
 // Main sections, linked (with a one-line summary) from every generated page so crawlers can find them.
 const sections=[
+  ['portfolio','Portfolio','Case studies and projects by Md Alamgir Hossain, PMP, in project leadership, business analysis, data and systems development.'],
   ['pm-faciliter/pmp-exam-simulator','Free PMP Exam Simulator','Five full-length PMP practice exams with 900 original questions, case studies, timed sections and results by domain.'],
   ['pm-faciliter','Exam Faciliter: Certification Exam Prep','Free exam prep for PMP, CAPM, PMI-RMP (risk management), ECBA, CBAP, ITIL 5 Foundation, CCMP (change management) and PL-300 (Power BI), with full-length mock exams, plus video lessons and quizzes.'],
   ['resources','Knowledge Lake','Articles on the PMP mindset, why projects fail, AI for project managers and business analysts, and project management in Canada.'],

@@ -2,7 +2,7 @@ import {Component,HostListener,NgZone,afterNextRender,inject} from '@angular/cor
 import {NavigationEnd,Router,RouterLink,RouterLinkActive,RouterOutlet} from '@angular/router';
 import {takeUntilDestroyed} from '@angular/core/rxjs-interop';
 import {AuthService} from './core/auth/auth.service';
-import {ABOUT_GROUP,NAV_GROUPS,NavGroup,navMatch} from './core/navigation';
+import {NAV_GROUPS,NavGroup,navMatch} from './core/navigation';
 import {SEO_PAGES,pageName} from './core/seo/seo-pages';
 import {Title} from '@angular/platform-browser';
 import {SiteSearchComponent} from './core/search/site-search.component';
@@ -12,7 +12,7 @@ import {startInteractionTracking} from './core/analytics';
 import {ProgressService} from './core/progress/progress.service';
 @Component({selector:'app-root',standalone:true,imports:[RouterOutlet,RouterLink,RouterLinkActive,SiteSearchComponent,RelatedReadingComponent,NextStepComponent],templateUrl:'./app.component.html',styleUrl:'./app.component.css'})
 export class AppComponent{
- readonly auth=inject(AuthService); readonly year=new Date().getFullYear(); menuOpen=false; readonly groups=NAV_GROUPS; readonly aboutGroup=ABOUT_GROUP; open:Record<string,boolean>={}; url='/'; crumbs:{label:string;path?:string}[]=[]; private title=inject(Title); topOpen:string|null=null; private hoverOpened:string|null=null; searchOpen=false; relatedPath:string|null=null;
+ readonly auth=inject(AuthService); readonly year=new Date().getFullYear(); menuOpen=false; readonly groups=NAV_GROUPS; open:Record<string,boolean>={}; url='/'; crumbs:{label:string;path?:string}[]=[]; private title=inject(Title); topOpen:string|null=null; private hoverOpened:string|null=null; searchOpen=false; relatedPath:string|null=null;
  private readonly router=inject(Router);isMobile=typeof window!=='undefined'&&window.innerWidth<=920;private desktopPreference=true;private workspace=false;
  readonly progress=inject(ProgressService);private readonly zone=inject(NgZone);
  constructor(){afterNextRender(()=>{startInteractionTracking();this.zone.run(()=>this.progress.start())});try{this.desktopPreference=localStorage.getItem('pmport-sidebar-open')!=='false'}catch{}this.applyRoute(this.router.url);this.router.events.pipe(takeUntilDestroyed()).subscribe(event=>{if(event instanceof NavigationEnd)this.applyRoute(event.urlAfterRedirects)})}

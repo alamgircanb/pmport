@@ -49,3 +49,14 @@
 .quick-go{margin-left:auto;color:var(--accent);font-weight:800;flex:none}
 @media(max-width:1000px){.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.quick-grid{grid-template-columns:1fr}}
+
+/* Selected work: three case studies straight under the banner */
+.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.work-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#0b2340;text-decoration:none;transition:border-color .2s}
+.work-card:hover,.work-card:focus-visible{border-color:var(--accent)}
+.work-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#fff}
+.work-card>div{display:flex;flex-direction:column;flex:1;padding:1.2rem}
+.work-card h3{margin:0 0 .5rem;font-size:1.15rem;line-height:1.3}
+.work-card p{margin:0 0 1rem;color:var(--muted);font-size:.92rem;line-height:1.55}
+.work-card .card-link{margin-top:auto}
+@media(max-width:900px){.work-grid{grid-template-columns:1fr}}

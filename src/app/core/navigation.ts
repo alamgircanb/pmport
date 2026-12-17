@@ -6,6 +6,13 @@ export interface NavLink{label:string;path:string;/** Highlight only on this exa
 export interface NavGroup{id:string;label:string;links:NavLink[]}
 
 export const NAV_GROUPS:NavGroup[]=[
+  {id:'portfolio',label:'Portfolio',links:[
+    {label:'Case studies & all work',path:'/portfolio',exact:true},
+    {label:'Professional work',path:'/portfolio/professional-work'},
+    {label:'Course work',path:'/portfolio/course-work'},
+    {label:'About Alamgir',path:'/about'},
+    {label:'Education',path:'/education'},
+    {label:'Credentials',path:'/credentials'}]},
   {id:'exam',label:'Exam Prep',links:[
     {label:'All exam simulators',path:'/pm-faciliter',exact:true},
     {label:'PMP',path:'/pm-faciliter/pmp-exam-simulator'},
@@ -51,17 +58,8 @@ export const NAV_GROUPS:NavGroup[]=[
     {label:'Events & gallery',path:'/events'}]},
 ];
 
-/** Shown at the bottom of the sidebar, after the main groups. */
-export const ABOUT_GROUP:NavGroup={id:'alamgir',label:'About Alamgir',links:[
-  {label:'Profile',path:'/about'},
-  {label:'All selected work',path:'/portfolio',exact:true},
-  {label:'Course work',path:'/portfolio/course-work'},
-  {label:'Professional work',path:'/portfolio/professional-work'},
-  {label:'Education',path:'/education'},
-  {label:'Credentials',path:'/credentials'}]};
-
 const ALL:{group?:NavGroup;link:NavLink}[]=[
-  ...[...NAV_GROUPS,ABOUT_GROUP].flatMap(group=>group.links.map(link=>({group,link}))),
+  ...NAV_GROUPS.flatMap(group=>group.links.map(link=>({group,link}))),
   {link:{label:'About PMPORT',path:'/about-pmport'}},
 ];
 

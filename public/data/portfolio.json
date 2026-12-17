@@ -1,7 +1,93 @@
 [
   {
-    "id": "business-analysis-data-analytics",
+    "id": "project-program-change-leadership",
     "number": "01",
+    "category": "Project, Program & Change Leadership",
+    "description": "Aligning people, plans, risks and reporting across partner organizations, vendors and volunteer teams.",
+    "tools": [
+      "PMP",
+      "Agile",
+      "Waterfall",
+      "Stakeholders",
+      "Change"
+    ],
+    "image": "pm_pg_leadership.webp",
+    "imageAlt": "Project, program and change leadership in a collaborative setting",
+    "priority": 1,
+    "workItems": [
+      {
+        "title": "Partner Reporting System Redesign",
+        "description": "Led the redesign of the reporting system used by PKSF partner organizations in Bangladesh. Reviewed the workflow with users, removed unneeded fields, resolved conflicting operations and finance requirements in a workshop, and added validation and calculated fields.",
+        "type": "Professional experience",
+        "term": "PKSF",
+        "highlight": "Reporting time cut by two weeks · about 200 partner organizations",
+        "tags": [
+          "Requirements",
+          "Workshops",
+          "Process redesign",
+          "Data quality"
+        ],
+        "priority": 1
+      },
+      {
+        "title": "Multi-Partner Program Delivery",
+        "description": "Coordinated development programs delivered through about 200 partner organizations at PKSF, covering planning, budgets, monitoring and reporting.",
+        "type": "Professional experience",
+        "term": "PKSF",
+        "highlight": "About 200 partner organizations · unified reporting",
+        "tags": [
+          "Program coordination",
+          "Budgeting",
+          "Monitoring",
+          "Governance"
+        ],
+        "priority": 2
+      },
+      {
+        "title": "Vendor & Stakeholder Coordination",
+        "description": "Wrote business and functional requirements and worked with software vendors from request for proposal to rollout and user training.",
+        "type": "Professional experience",
+        "term": "PKSF",
+        "highlight": "RFP to rollout · user training",
+        "tags": [
+          "BRD / FRD",
+          "Vendors",
+          "UAT",
+          "Training"
+        ],
+        "priority": 3
+      },
+      {
+        "title": "Volunteer Program Leadership",
+        "description": "Director of Volunteers for PMI Regina South Saskatchewan Chapter: recruiting, onboarding and placing volunteers where the chapter needs them.",
+        "type": "Volunteer leadership",
+        "term": "Since 2026",
+        "highlight": "Current volunteer role",
+        "tags": [
+          "Leadership",
+          "Onboarding",
+          "Coordination"
+        ],
+        "priority": 4
+      },
+      {
+        "title": "Agile Artifact Templates",
+        "description": "Ready-to-use Excel templates for agile project managers in nine categories, from product requirements and planning to Scrum, Kanban, XP and scaled-agile artifacts, with a master index.",
+        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership/tree/main/Agile%20artifact%20Templates",
+        "type": "Templates",
+        "tags": [
+          "Scrum",
+          "Kanban",
+          "Excel"
+        ],
+        "priority": 5,
+        "highlight": "121 Excel files in nine categories"
+      }
+    ]
+  },
+  {
+    "id": "business-analysis-data-analytics",
+    "number": "02",
     "category": "Business Analysis, Data Analytics & Intelligence",
     "description": "Turning business needs and operational data into clear requirements, useful insights and decision-ready reporting.",
     "tools": [
@@ -13,8 +99,100 @@
     ],
     "image": "power-bi-project-presentation.webp",
     "imageAlt": "Alamgir presenting a project progress dashboard to his team",
-    "priority": 1,
+    "priority": 2,
     "workItems": [
+      {
+        "title": "Service Management System Design",
+        "description": "Analysis and design of a service information system for an appliance retailer: scope, schedule, risks, process models, database design and cost feasibility.",
+        "repositoryUrl": "https://github.com/hossain8078/BusinessAnalysis_and_RequirementManagement",
+        "type": "Final project",
+        "course": "COMP 237 · Systems Analysis & Design",
+        "term": "Fall 2026",
+        "highlight": "20 deliverables · led a team of eight",
+        "tags": [
+          "Requirements",
+          "DFD & ERD",
+          "WBS & PERT",
+          "Cost feasibility"
+        ],
+        "slug": "service-management-system-design",
+        "featured": true,
+        "featuredOrder": 1,
+        "image": "work/service-management-system-design.webp",
+        "imageAlt": "Entity relationship diagram of the service system with ten entities in crow’s-foot notation",
+        "caseStudy": {
+          "role": "Team lead of eight. I also produced the process data flow, the entity relationship diagram, the database normalization and the RACI chart.",
+          "problem": "In the case, Appliance Warehouse sells appliances and parts but sends repair work to competitors. It has no system to book visits, schedule technicians, order parts or invoice service calls.",
+          "did": [
+            "Planned the work with a work breakdown structure of 36 tasks and milestones, PERT estimates and a 12-item risk register.",
+            "Modelled the processes with a context diagram and a balanced diagram 0.",
+            "Turned the repair-pricing rules into a decision table and a matching decision tree.",
+            "Designed the data model: ten entities, normalized to ten tables in third normal form.",
+            "Compared costs and benefits over a five-year life, including security, maintenance and retirement."
+          ],
+          "result": [
+            "Critical path of 98.5 working days.",
+            "Five-year cost estimate of $318,376.",
+            "Projected payback of 2.3 years, based on the case assumptions.",
+            "Delivered as a project binder and a management presentation."
+          ],
+          "links": [
+            {
+              "label": "Project files on GitHub",
+              "url": "https://github.com/hossain8078/BusinessAnalysis_and_RequirementManagement/tree/main/FinalProject"
+            }
+          ],
+          "note": "Academic case study. The company is fictional and the financial figures are projections from the case."
+        },
+        "priority": 1
+      },
+      {
+        "title": "Retail Sales Data Warehouse & Power BI Dashboard",
+        "description": "End-to-end reporting solution: raw CSV files cleaned in SSIS, loaded into a SQL Server star schema and presented in a two-page Power BI dashboard.",
+        "repositoryUrl": "https://github.com/hossain8078/Data_Management_Systems/tree/main/final-project-retail-sales",
+        "type": "Final project",
+        "course": "COMP 234 · Data Management Systems",
+        "term": "Winter 2026",
+        "highlight": "CSV to star schema to dashboard",
+        "tags": [
+          "SQL Server",
+          "SSIS",
+          "Power BI",
+          "Star schema"
+        ],
+        "slug": "retail-sales-power-bi-dashboard",
+        "featured": true,
+        "featuredOrder": 2,
+        "image": "work/retail-sales-power-bi-dashboard.webp",
+        "imageAlt": "Power BI dashboard showing total sales, quantity and average price with breakdowns by province, product and date",
+        "caseStudy": {
+          "role": "Two-person project with Md Moksudul Haque.",
+          "problem": "Sales data for five stores arrived as raw files with inconsistent dates, missing values and duplicates. Managers could not compare products, stores or provinces.",
+          "did": [
+            "Designed a star schema with one fact table and product, store and date dimensions.",
+            "Built an SSIS package to parse mixed date formats, remove duplicate dimension values and look up warehouse keys.",
+            "Wrote validation queries to compare totals and find duplicate transactions.",
+            "Built a two-page Power BI dashboard with filters for category and store."
+          ],
+          "result": [
+            "The dashboard reports $343.51K in sales and 750 units.",
+            "Alberta leads the three provinces with $156.30K.",
+            "Electronics sold only nine more units than stationery but earned far more, driven by laptop prices."
+          ],
+          "links": [
+            {
+              "label": "Source, SSIS and SQL on GitHub",
+              "url": "https://github.com/hossain8078/Data_Management_Systems/tree/main/final-project-retail-sales"
+            },
+            {
+              "label": "Dashboard file and PDF guides",
+              "url": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/Final%20Project_SSIS_SQL_PowerBI_Final"
+            }
+          ],
+          "note": "Academic project using a supplied sample dataset. The repository explains how rejected rows affect the totals."
+        },
+        "priority": 2
+      },
       {
         "title": "Telecom Customer Churn Prediction",
         "description": "Capstone comparing Logistic Regression, Random Forest and a Keras neural network on 7,043 telecom customers, ending with a cost-based retention recommendation.",
@@ -30,46 +208,131 @@
           "Colab"
         ],
         "featured": true,
-        "priority": 1
+        "priority": 3,
+        "slug": "telecom-customer-churn-prediction",
+        "featuredOrder": 3,
+        "image": "work/telecom-customer-churn-prediction.webp",
+        "imageAlt": "Line chart of business cost against decision threshold for three churn models",
+        "caseStudy": {
+          "role": "Individual capstone project.",
+          "problem": "A telecom company loses customers and wants to know who is likely to leave, so it can make retention offers without wasting money on customers who would stay.",
+          "did": [
+            "Cleaned 7,043 customer records and explored what separates customers who leave from those who stay.",
+            "Built one preprocessing pipeline and tuned Logistic Regression and Random Forest with five-fold cross-validation.",
+            "Trained a Keras neural network with early stopping and fixed seeds.",
+            "Chose the decision threshold from the estimated cost of missed customers and unnecessary offers."
+          ],
+          "result": [
+            "ROC-AUC of 0.84. All three models were within 0.003 of each other.",
+            "At a threshold of 0.35, Logistic Regression finds 339 of the 374 customers who left.",
+            "Estimated churn cost falls by about 24% under the stated assumptions.",
+            "Recommended Logistic Regression: equal performance, easier to explain and maintain."
+          ],
+          "links": [
+            {
+              "label": "Open the notebook",
+              "url": "https://github.com/hossain8078/Machine-Learning-and-Deep-Learning/blob/main/capstone/Capstone_Telecom_Churn_Prediction.ipynb"
+            },
+            {
+              "label": "All machine learning work",
+              "url": "https://github.com/hossain8078/Machine-Learning-and-Deep-Learning"
+            }
+          ],
+          "note": "Uses the public IBM Telco Customer Churn dataset. Business costs are illustrative assumptions."
+        }
       },
       {
-        "title": "Executive Power BI Dashboard",
-        "description": "Dashboard and business-intelligence portfolio work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/Final%20Project_SSIS_SQL_PowerBI_Final",
-        "priority": 2
-      },
-      {
-        "title": "Wine Classification Model",
-        "description": "Applied machine-learning classification work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/blob/main/MachineLearning%26DeepLearning/Wine_Classification_EDA%20and%20RegressionModel.ipynb",
-        "priority": 3
-      },
-      {
-        "title": "Data Modelling and Cleaning",
-        "description": "Data preparation, modelling and analysis work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/DataScienceBasicsProject",
+        "title": "Consultation Booking System",
+        "description": "Business analysis case study that goes from a system request through feasibility and requirements to a clickable prototype.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/SystemsAnalysis_CaseStudy_ConsultationBooking",
+        "type": "Case study",
+        "course": "COMP 237 · Systems Analysis & Design",
+        "term": "Fall 2026",
+        "highlight": "25 requirements traced to a working prototype",
+        "tags": [
+          "Requirements",
+          "MoSCoW",
+          "Use cases",
+          "Prototype"
+        ],
+        "slug": "consultation-booking-system",
+        "featured": true,
+        "featuredOrder": 4,
+        "image": "work/consultation-booking-system.webp",
+        "imageAlt": "Booking calendar screen with open, selected and booked meeting slots",
+        "caseStudy": {
+          "role": "Group project for the Systems Analysis and Design course.",
+          "problem": "An instructor books student consultations by email and a paper sign-up sheet. Bookings take several emails, meetings are missed and records are rarely kept.",
+          "did": [
+            "Wrote the business case and compared four alternatives for feasibility.",
+            "Planned the interview and student questionnaire.",
+            "Defined 15 functional and 10 non-functional requirements, prioritized with MoSCoW.",
+            "Linked requirements to user stories, use cases and prototype screens.",
+            "Built a clickable prototype and a user manual."
+          ],
+          "result": [
+            "Recommended Microsoft Bookings on the existing Microsoft 365 licence.",
+            "Estimated payback of about eight months.",
+            "Every must-have requirement maps to at least one prototype screen."
+          ],
+          "links": [
+            {
+              "label": "Try the clickable prototype",
+              "url": "https://alamgircanb.github.io/Business-Analysis-Data-Analytics-Intelligence/SystemsAnalysis_CaseStudy_ConsultationBooking/08_GUI_Prototype/prototype/"
+            },
+            {
+              "label": "All eight deliverables on GitHub",
+              "url": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/SystemsAnalysis_CaseStudy_ConsultationBooking"
+            }
+          ],
+          "note": "Academic case study. Interview answers and figures are illustrative examples prepared by the student team."
+        },
         "priority": 4
+      },
+      {
+        "title": "Business Analysis Template Library",
+        "description": "Editable Excel templates covering the full business analysis lifecycle, from governance and elicitation to testing and transition.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/BusinessAnalysis%20Practice%20Lead%20Artifact%20Templates",
+        "type": "Templates",
+        "highlight": "162 templates in 10 categories",
+        "tags": [
+          "Business analysis",
+          "Excel"
+        ],
+        "priority": 5
+      },
+      {
+        "title": "S&P 500 Data Engineering Project",
+        "description": "Three-person project: a Python notebook that collects S&P 500 data by API and web scraping, then adds moving averages and candlestick charts.",
+        "repositoryUrl": "https://github.com/alamgircanb/Business-Analysis-Data-Analytics-Intelligence/tree/main/DataScienceBasicsProject/S%26P%20500%20Data%20Engineering%20Project",
+        "type": "Final project",
+        "tags": [
+          "Python",
+          "pandas"
+        ],
+        "priority": 6
       }
     ]
   },
   {
     "id": "it-systems-development",
-    "number": "02",
+    "number": "03",
     "category": "IT & Systems Development",
     "description": "Designing and developing practical applications, APIs and connected systems using layered, maintainable approaches.",
     "tools": [
-      ".NET 9",
-      "REST APIs",
+      ".NET",
+      "AWS",
+      "Angular",
       "Java",
       "SQL"
     ],
     "image": "it-systems-development.webp",
     "imageAlt": "Information technology and systems development project work",
-    "priority": 2,
+    "priority": 3,
     "workItems": [
       {
         "title": "WWI Customer Order Portal API",
-        "description": "Team DevOps project (Sprint Connect): a layered .NET 9 Web API where customers search their orders and track delivery status. I owned the repository, GitHub Actions workflow and pull request reviews.",
+        "description": "Team DevOps project: a layered .NET 9 Web API where customers search their orders and track delivery status. I owned the repository, build workflow and pull request reviews.",
         "repositoryUrl": "https://github.com/hossain8078/COMP268Final",
         "type": "Final project",
         "course": "COMP 268 · Enterprise Application Development 2",
@@ -82,7 +345,31 @@
           "GitHub Actions"
         ],
         "featured": true,
-        "priority": 1
+        "priority": 1,
+        "slug": "customer-order-portal-api",
+        "featuredOrder": 6,
+        "image": "work/customer-order-portal-api.webp",
+        "imageAlt": "Layered design: client, controllers, services, repositories and SQL Server",
+        "caseStudy": {
+          "role": "Operations Specialist on a three-person team, with developers Arijit Chakma and Md Moksudul Haque. I owned the repository, README, GitHub Actions workflow and pull request reviews.",
+          "problem": "Customers of Wide World Importers, a Microsoft sample company, must phone or email to find an order or check its delivery status.",
+          "did": [
+            "Set up the repository and reviewed and merged the team’s pull requests.",
+            "Built a GitHub Actions workflow that restores, builds, checks formatting and publishes the API.",
+            "Worked from user stories with acceptance criteria.",
+            "Kept controllers, services and repositories in separate layers."
+          ],
+          "result": [
+            "Two user stories delivered: search my orders and see delivery status.",
+            "Each push and pull request is built and checked automatically."
+          ],
+          "links": [
+            {
+              "label": "Source code on GitHub",
+              "url": "https://github.com/hossain8078/COMP268Final"
+            }
+          ]
+        }
       },
       {
         "title": "Serverless Image Processing Pipeline",
@@ -99,7 +386,36 @@
           "Python"
         ],
         "featured": true,
-        "priority": 2
+        "priority": 2,
+        "slug": "serverless-image-processing-pipeline",
+        "featuredOrder": 5,
+        "image": "work/serverless-image-processing-pipeline.webp",
+        "imageAlt": "Step Functions workflow from start through resize and a success check to succeeded or failed",
+        "caseStudy": {
+          "role": "Individual capstone project.",
+          "problem": "Uploaded images need smaller versions. Resizing them by hand is slow, and a server that waits for uploads costs money while idle.",
+          "did": [
+            "Designed an event-driven workflow: an upload to S3 starts a Step Functions state machine that runs a Lambda function.",
+            "Added an API Gateway endpoint so other systems can request a resize.",
+            "Handled failures with retries, an error path and CloudWatch logs.",
+            "Defined the whole stack as code with AWS SAM and wrote unit tests."
+          ],
+          "result": [
+            "Thumbnails are created automatically after each upload.",
+            "18 unit tests pass.",
+            "Includes a user manual, deployment evidence and a demo video."
+          ],
+          "links": [
+            {
+              "label": "Watch the demo video",
+              "url": "https://www.youtube.com/watch?v=mnUfHY-X5wI"
+            },
+            {
+              "label": "Source code on GitHub",
+              "url": "https://github.com/hossain8078/serverless-image-processing-pipeline"
+            }
+          ]
+        }
       },
       {
         "title": "Java Client–Server Chat Application",
@@ -115,74 +431,71 @@
           "Swing",
           "Threads"
         ],
-        "featured": true,
         "priority": 3
       },
       {
-        "title": "Wide World Importers REST API",
-        "description": "Layered API using controllers, services, repositories, DTOs and a database context.",
-        "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development",
+        "title": "PMPORT Learning Platform",
+        "description": "This website: a free learning platform for project managers, analysts and data professionals, with exam simulators, templates, calculators and practice labs.",
+        "repositoryUrl": "https://github.com/alamgircanb/pmport",
+        "type": "Personal project",
+        "highlight": "Live at pmport.ca",
+        "tags": [
+          "Angular",
+          "TypeScript",
+          "Vercel"
+        ],
         "priority": 4
       },
       {
-        "title": "EyeMax Cinemas Web Application",
-        "description": "Web application development project.",
-        "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development/tree/main/ASP.NET_MVC_WEB%20Application",
+        "title": "Cisco and AWS Network Design",
+        "description": "Network design for a consumer goods company: IP addressing, subnets, topology and cost for an on-premises Cisco network, compared with an AWS cloud design.",
+        "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development/tree/main/Networking%26Cloud_Basics/Cisco_Network_Design_Project",
+        "type": "Final project",
+        "highlight": "On-premises and cloud options compared",
+        "tags": [
+          "Cisco",
+          "AWS VPC",
+          "Subnetting"
+        ],
         "priority": 5
       },
       {
-        "title": "Java Client–Server Application",
-        "description": "Java client-server and data-structure work.",
-        "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development/tree/main/ProgrammingWithJava/3.JavaAdvance/FinalProject/FinalProject/src/finalproject",
-        "priority": 6
-      }
-    ]
-  },
-  {
-    "id": "project-program-change-leadership",
-    "number": "03",
-    "category": "Project, Program & Change Leadership",
-    "description": "Aligning stakeholders, resources, risks and reporting so complex initiatives move from planning to measurable results.",
-    "tools": [
-      "PMP",
-      "Agile",
-      "Waterfall",
-      "Stakeholders",
-      "Change"
-    ],
-    "image": "pm_pg_leadership.webp",
-    "imageAlt": "Project, program and change leadership in a collaborative setting",
-    "priority": 3,
-    "workItems": [
-      {
-        "title": "Agile Artifact Templates",
-        "description": "Ready-to-use Excel templates for agile project managers in nine categories, from product requirements and planning to Scrum, Kanban, XP and scaled-agile artifacts, with a master index.",
-        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership/tree/main/Agile%20artifact%20Templates",
-        "type": "Templates",
+        "title": "EyeMax Cinemas Web Application",
+        "description": "ASP.NET MVC web application for a cinema, with controllers, views and data access objects.",
+        "repositoryUrl": "https://github.com/alamgircanb/IT-Systems-Development/tree/main/ASP.NET_MVC_WEB%20Application",
+        "priority": 6,
+        "type": "Final project",
+        "course": "COMP 235",
         "tags": [
-          "Scrum",
-          "Kanban",
-          "Excel"
+          "ASP.NET MVC",
+          "C#"
+        ]
+      },
+      {
+        "title": "Wide World Importers Angular Interface",
+        "description": "Angular front end with customer and order search, routing and server-side rendering.",
+        "repositoryUrl": "https://github.com/alamgircanb/Lab2-WWI-UI",
+        "type": "Labs",
+        "course": "COMP 267",
+        "term": "Fall 2026",
+        "tags": [
+          "Angular",
+          "TypeScript"
         ],
-        "priority": 1
+        "priority": 7
       },
       {
-        "title": "Reporting Process Redesign",
-        "description": "Reporting and operational-process improvement work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
-        "priority": 2
-      },
-      {
-        "title": "Multi-Partner Program Delivery",
-        "description": "Program delivery and governance experience.",
-        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
-        "priority": 3
-      },
-      {
-        "title": "Stakeholder and Vendor Coordination",
-        "description": "Stakeholder, vendor and delivery coordination work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Project-Program-Change-Leadership",
-        "priority": 4
+        "title": "GemKid Learning Portal (demo)",
+        "description": "Browser-based learning demo for Grades 1–8 with lessons and games in math, logic, coding and languages. Lessons are drafts and progress stays on the device.",
+        "repositoryUrl": "https://github.com/alamgircanb/gemkid",
+        "type": "Personal project",
+        "highlight": "12 draft lessons · automated tests",
+        "tags": [
+          "React",
+          "TypeScript",
+          "Playwright"
+        ],
+        "priority": 8
       }
     ]
   },
@@ -215,9 +528,36 @@
         "priority": 1
       },
       {
+        "title": "Database Labs",
+        "description": "SQL Server, MongoDB and Power BI labs covering constraints, payroll, aggregation and document queries, plus an equipment rental case study.",
+        "repositoryUrl": "https://github.com/hossain8078/Data_Management_Systems",
+        "type": "Labs",
+        "course": "COMP 234",
+        "term": "Winter 2026",
+        "tags": [
+          "SQL Server",
+          "MongoDB",
+          "Power BI"
+        ],
+        "priority": 2
+      },
+      {
+        "title": "Systems Analysis Deliverables",
+        "description": "Business case, feasibility, interview documents, requirements, user manual and prototype for a system request.",
+        "repositoryUrl": "https://github.com/hossain8078/BusinessAnalysis_and_RequirementManagement/tree/main/SystemRequestandRequirementAnalysis",
+        "type": "Coursework",
+        "course": "COMP 237",
+        "term": "Fall 2026",
+        "tags": [
+          "Requirements",
+          "Feasibility"
+        ],
+        "priority": 3
+      },
+      {
         "title": "Data Structures Labs",
         "description": "One NetBeans launcher for generic collections, linked lists, recursion, algorithm efficiency and binary search trees.",
-        "repositoryUrl": "https://github.com/hossain8078/COMP285Labs",
+        "repositoryUrl": "https://github.com/hossain8078/COMP258LabsTr",
         "type": "Labs",
         "course": "COMP 258",
         "term": "Fall 2026",
@@ -225,12 +565,12 @@
           "Java",
           "Algorithms"
         ],
-        "priority": 2
+        "priority": 4
       },
       {
         "title": "Programming Concepts – Java",
         "description": "Labs that grow one banking program step by step, plus a multi-threaded client/server final project for a SQL Server song database.",
-        "repositoryUrl": "https://github.com/hossain8078/ProgrammingConceptGit",
+        "repositoryUrl": "https://github.com/hossain8078/Programming_Concept_Java",
         "type": "Coursework",
         "course": "COMP 233",
         "term": "Winter 2026",
@@ -238,25 +578,7 @@
           "Java",
           "SQL Server"
         ],
-        "priority": 3
-      },
-      {
-        "title": "Business Information Systems Coursework",
-        "description": "BIS coursework, technical labs and applied projects.",
-        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
-        "priority": 4
-      },
-      {
-        "title": "Systems Analysis and Requirements Exercises",
-        "description": "Systems analysis and requirements-management work.",
-        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
         "priority": 5
-      },
-      {
-        "title": "Technical Labs and Team Projects",
-        "description": "Development, data, cloud and team projects.",
-        "repositoryUrl": "https://github.com/alamgircanb/Academic-Projects-Applied-Learning",
-        "priority": 6
       }
     ]
   }

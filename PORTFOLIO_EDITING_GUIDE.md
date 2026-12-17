@@ -33,7 +33,7 @@ Duplicate one object inside `workItems`, then change its title, description, lin
 
 JSON does not allow comments. Keep the final item without a trailing comma and validate the file before deployment.
 
-## Optional details and "Recent final projects"
+## Optional details
 
 Work items can also carry these optional fields:
 
@@ -46,4 +46,19 @@ Work items can also carry these optional fields:
 "featured": true
 ```
 
-`type`, `course` and `term` show as a badge line above the title, `tags` as small chips, and `highlight` as a key-result line. Any item with `"featured": true` also appears as a card in **Recent final projects** at the top of the Portfolio page. Remove `featured` (or set it to `false`) when a project is no longer recent.
+`type`, `course` and `term` show as a badge line above the title, `tags` as small chips, and `highlight` as a key-result line.
+
+## Case studies
+
+Six projects have their own page at `/portfolio/<slug>`. They appear as cards at the top of the Portfolio page, and the first three also appear on the home page.
+
+To add one, copy an existing item that has a `caseStudy` block in `portfolio.json` and change:
+
+- `slug`: the page address, lowercase words joined by hyphens
+- `featured` and `featuredOrder`: the lowest number appears first
+- `image` and `imageAlt`: a 1200 × 675 picture in `public/work/`
+- `caseStudy`: `role`, `problem`, `did`, `result`, `links` and an optional `note`
+
+Then add a matching `portfolio/<slug>` entry to `src/app/core/seo/seo-pages.json`, with a 1200 × 630 sharing picture in `public/og/`. The build stops with a message if this entry is missing.
+
+Work without a public file, such as job experience, can leave out `repositoryUrl`. Course Work leaves out items typed `Personal project` or `Templates`.
